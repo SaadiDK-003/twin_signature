@@ -1,0 +1,57 @@
+[
+  {
+    "handle": "royal-aura",
+    "title": "Royal Aura",
+    "gender": "Unisex",
+    "inspired_by": "Baccarat Rouge 540",
+    "price": 2499,
+    "original_retail_price": 99465,
+    "size": "50 mL",
+    "test_quantity": 5,
+    "image": "Royal_Aura_Blue_Bottle_and_Box.png"
+  },
+  {
+    "handle": "black-dynasty",
+    "title": "Black Dynasty",
+    "gender": "Men",
+    "inspired_by": "Tom Ford Ombré Leather",
+    "price": 2999,
+    "original_retail_price": 45588,
+    "size": "50 mL",
+    "test_quantity": 5,
+    "image": "Black_Dynasty_Perfume_Bottle_and_Box-4.png"
+  },
+  {
+    "handle": "crown-elite",
+    "title": "Crown Elite",
+    "gender": "Men",
+    "inspired_by": "Creed Aventus",
+    "price": 2499,
+    "original_retail_price": 107754,
+    "size": "50 mL",
+    "test_quantity": 5,
+    "image": "Crown_Elite_perfume_bottle_and_box-1.png"
+  },
+  {
+    "handle": "queenea",
+    "title": "Queenéa",
+    "gender": "Women",
+    "inspired_by": "Versace Bright Crystal",
+    "price": 2499,
+    "original_retail_price": 38128,
+    "size": "50 mL",
+    "test_quantity": 5,
+    "image": "QUEENEA_Perfume_Bottle_and_Box-2.png"
+  },
+  {
+    "handle": "her-majesty",
+    "title": "Her Majesty",
+    "gender": "Women",
+    "inspired_by": "YSL Libre",
+    "price": 2499,
+    "original_retail_price": 51114,
+    "size": "50 mL",
+    "test_quantity": 5,
+    "image": "Her_Majesty_Ruby_Perfume_Set-3.png"
+  }
+]

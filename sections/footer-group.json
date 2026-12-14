@@ -41,7 +41,7 @@
             "giveaway_prize": "A signature scent, just for you.",
             "giveaway_end": "",
             "giveaway_button": "Enter the giveaway",
-            "giveaway_success_heading": "You\u2019re on the list.",
+            "giveaway_success_heading": "You’re on the list.",
             "giveaway_success_text": "Thank you for joining us. Look out for giveaway updates in your inbox.",
             "giveaway_success_button": "Continue shopping",
             "giveaway_decline": "Maybe next time",
@@ -49,7 +49,8 @@
             "giveaway_terms_url": "",
             "giveaway_terms_label": "View giveaway rules",
             "giveaway_show_image": true,
-            "giveaway_image_caption": "Beyond fragrance."
+            "giveaway_image_caption": "Beyond fragrance.",
+            "giveaway_image": "shopify://shop_images/Royal_Aura_Blue_Bottle_and_Box.png"
           }
         }
       },
@@ -59,7 +60,7 @@
       ],
       "settings": {
         "information_menu": "twin-signature-information",
-        "description": "Twin Signature was founded on the belief that perfume is more than a finishing touch\u2014it's a personal expression of who you are.",
+        "description": "Twin Signature was founded on the belief that perfume is more than a finishing touch—it's a personal expression of who you are.",
         "newsletter_text": "Subscribe to our newsletter for new arrivals, fragrance stories, and special offers.",
         "instagram": "",
         "facebook": "",

@@ -170,7 +170,7 @@
   });
   let quickViewController;
   function prepareQuickView(product, url) {
-    $$('.product-breadcrumb,.product-accordion,.product-share,.product-gallery__navigation',product).forEach(element => element.remove());
+    $$('.product-breadcrumb,.product-accordion,.product-share,.product-gallery__navigation,.original-reference',product).forEach(element => element.remove());
     const originalTitle = $('h1',product);
     if (originalTitle) {
       const title = document.createElement('h2');

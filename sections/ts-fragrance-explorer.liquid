@@ -1,0 +1,40 @@
+{% assign product_count = 0 %}
+{% capture tabs %}{% for block in section.blocks %}{% assign item = block.settings.product %}{% if item != blank %}
+  <button type="button" role="tab" id="ExploreTab-{{ section.id }}-{{ block.id }}" aria-controls="ExplorePanel-{{ section.id }}-{{ block.id }}" aria-selected="{% if product_count == 0 %}true{% else %}false{% endif %}" tabindex="{% if product_count == 0 %}0{% else %}-1{% endif %}">{{ item.title | escape }}</button>
+  {% assign product_count = product_count | plus: 1 %}
+{% endif %}{% endfor %}{% endcapture %}
+{% if product_count > 0 %}
+<div class="container section-space fragrance-explorer" data-tabs>
+  {% render 'ts-section-heading', heading: section.settings.heading, subtitle: section.settings.subtitle %}
+  {% if product_count > 1 %}<div class="product-tabs fragrance-explorer__tabs" role="tablist" aria-label="{{ section.settings.heading | default: 'Explore the fragrances' | escape }}">{{ tabs }}</div>{% endif %}
+  {% assign item_index = 0 %}
+  {% for block in section.blocks %}{% assign item = block.settings.product %}{% if item != blank %}
+    <div class="fragrance-explorer__panel" id="ExplorePanel-{{ section.id }}-{{ block.id }}" {% if product_count > 1 %}role="tabpanel" aria-labelledby="ExploreTab-{{ section.id }}-{{ block.id }}"{% endif %} {% unless item_index == 0 %}hidden{% endunless %} {{ block.shopify_attributes }}>
+      {% if item.featured_image != blank %}<a class="fragrance-explorer__image" href="{{ item.url }}" aria-label="Discover {{ item.title | escape }}">{% render 'ts-media', image: item.featured_image, alt: item.title, width: 1000, height: 1000, sizes: '(min-width: 750px) 45vw, 100vw' %}</a>{% endif %}
+      <div class="fragrance-explorer__content">
+        {% if item.metafields.custom.gender.value != blank %}<p class="eyebrow">{{ item.metafields.custom.gender.value | escape }}</p>{% endif %}
+        <h3>{{ item.title | escape }}</h3>
+        {% render 'ts-fragrance-details', product: item %}
+        {% render 'ts-price', product: item %}
+        {% if section.settings.button_label != blank %}<a class="button" href="{{ item.url }}" aria-label="{{ section.settings.button_label | escape }}: {{ item.title | escape }}">{{ section.settings.button_label | escape }}</a>{% endif %}
+      </div>
+    </div>
+    {% assign item_index = item_index | plus: 1 %}
+  {% endif %}{% endfor %}
+</div>
+{% elsif request.design_mode %}<div class="container editor-placeholder">Choose a product to explore.</div>{% endif %}
+{% schema %}
+{
+  "name": "Fragrance explorer",
+  "settings": [
+    { "type": "header", "content": "Heading" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Which One Is Yours?" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle", "default": "Explore the inspirations behind Twin Signature." },
+    { "type": "header", "content": "Product link" },
+    { "type": "text", "id": "button_label", "label": "Button text", "default": "Discover fragrance", "info": "Leave empty to hide the button." }
+  ],
+  "blocks": [{ "type": "product", "name": "Fragrance", "settings": [{ "type": "product", "id": "product", "label": "Product", "info": "Image, name, inspiration, size and price come directly from this product." }] }],
+  "max_blocks": 8,
+  "presets": [{ "name": "Fragrance explorer" }]
+}
+{% endschema %}

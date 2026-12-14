@@ -5,7 +5,7 @@
   assign media_height = height | default: 1000
 %}
 {% if image != blank %}
-  {{ image | image_url: width: media_width | image_tag: widths: '320, 480, 640, 960, 1200, 1600, 2000', sizes: sizes, loading: media_loading, alt: media_alt, class: class }}
+  {{ image | image_url: width: media_width | image_tag: widths: '320, 480, 640, 750, 800, 960, 1000, 1200, 1400, 1600, 1920, 2000', sizes: sizes, loading: media_loading, alt: media_alt, class: class }}
 {% elsif fallback != blank %}
   <img src="{{ fallback | asset_url }}" alt="{{ media_alt | escape }}" width="{{ media_width }}" height="{{ media_height }}" loading="{{ media_loading }}" class="{{ class }}">
 {% endif %}

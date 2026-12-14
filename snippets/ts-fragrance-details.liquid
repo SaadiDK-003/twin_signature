@@ -1,0 +1,6 @@
+{% liquid
+  assign inspiration = product.metafields.custom.inspired_by.value
+  assign bottle_size = product.options_by_name['Size'].values | first
+%}
+{% if inspiration != blank %}<p class="fragrance-inspiration{% if compact %} fragrance-inspiration--compact{% endif %}">Inspired by <span>{{ inspiration | escape }}</span></p>{% endif %}
+{% if product.type != blank or bottle_size != blank %}<p class="fragrance-format">{{ product.type | escape }}{% if product.type != blank and bottle_size != blank %}<span aria-hidden="true"> · </span>{% endif %}{{ bottle_size | escape }}</p>{% endif %}

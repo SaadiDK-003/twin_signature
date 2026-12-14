@@ -1,0 +1,92 @@
+[
+  {
+    "collectionCtaSpread": 0,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4553,
+    "priceBaselineSpread": 0,
+    "width": 1920
+  },
+  {
+    "collectionCtaSpread": 0,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4342,
+    "priceBaselineSpread": 0,
+    "width": 1440
+  },
+  {
+    "collectionCtaSpread": 0,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4268,
+    "priceBaselineSpread": 0,
+    "width": 1280
+  },
+  {
+    "collectionCtaSpread": 0,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4111,
+    "priceBaselineSpread": 0,
+    "width": 1024
+  },
+  {
+    "collectionCtaSpread": 0,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4201,
+    "priceBaselineSpread": 0,
+    "width": 834
+  },
+  {
+    "collectionCtaSpread": 0,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4207,
+    "priceBaselineSpread": 0,
+    "width": 768
+  },
+  {
+    "collectionCtaSpread": null,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 4569,
+    "priceBaselineSpread": 0,
+    "width": 600
+  },
+  {
+    "collectionCtaSpread": null,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 5078,
+    "priceBaselineSpread": 0,
+    "width": 430
+  },
+  {
+    "collectionCtaSpread": null,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 5110,
+    "priceBaselineSpread": 0,
+    "width": 390
+  },
+  {
+    "collectionCtaSpread": null,
+    "newsletterFits": true,
+    "outOfBounds": [],
+    "overflow": false,
+    "pageHeight": 5499,
+    "priceBaselineSpread": 0,
+    "width": 320
+  }
+]

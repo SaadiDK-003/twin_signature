@@ -19,7 +19,8 @@
       {% assign rating = product.metafields.custom.demo_rating.value %}
       {% if rating != blank %}<div class="rating" aria-label="Demo rating: {{ rating }} out of 5"><span class="rating-stars" style="--rating:{{ rating | times: 20 }}%" aria-hidden="true">★★★★★</span></div>{% endif %}
       <h3><a href="{{ product.url }}">{{ product.title | escape }}</a></h3>
-      {% render 'ts-price', product: product %}
+      {% render 'ts-fragrance-details', product: product, compact: true %}
+    {% render 'ts-price', product: product %}
     </div>
   </article>
 {% endif %}

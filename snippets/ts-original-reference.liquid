@@ -1,0 +1,11 @@
+{% liquid
+  assign inspiration = product.metafields.custom.inspired_by.value
+  assign reference_price = product.metafields.custom.original_retail_price.value
+%}
+{% if inspiration != blank and reference_price != blank and reference_price > 0 %}
+  <aside class="original-reference" aria-label="Original fragrance retail reference">
+    <p class="original-reference__label">Original fragrance retail reference</p>
+    <p><span>{{ inspiration | escape }}</span><strong>Approx. PKR {{ reference_price | times: 100 | money_without_currency }}</strong></p>
+    <small>Approximate reference supplied by the brand. Original fragrance pricing can vary by retailer and bottle size.</small>
+  </aside>
+{% endif %}

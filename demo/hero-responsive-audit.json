@@ -1,0 +1,82 @@
+[
+  {
+    "copyBottom": 593,
+    "fit": "contain",
+    "heroHeight": 794,
+    "imageRatioError": 0.0011805213969502404,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-hero-v1.png",
+    "textInside": true,
+    "width": 1920
+  },
+  {
+    "copyBottom": 485,
+    "fit": "contain",
+    "heroHeight": 594,
+    "imageRatioError": 0.0011994002998498845,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-hero-v1.png",
+    "textInside": true,
+    "width": 1440
+  },
+  {
+    "copyBottom": 317,
+    "fit": "contain",
+    "heroHeight": 421,
+    "imageRatioError": 0.0011887072808320909,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-hero-v1.png",
+    "textInside": true,
+    "width": 1024
+  },
+  {
+    "copyBottom": 263,
+    "fit": "contain",
+    "heroHeight": 314,
+    "imageRatioError": 0.0011946241911395816,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-hero-v1.png",
+    "textInside": true,
+    "width": 768
+  },
+  {
+    "copyBottom": 208,
+    "fit": "contain",
+    "heroHeight": 244,
+    "imageRatioError": 0.001076440058947803,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-hero-v1.png",
+    "textInside": true,
+    "width": 600
+  },
+  {
+    "copyBottom": 272,
+    "fit": "contain",
+    "heroHeight": 737,
+    "imageRatioError": 0.00025008901372325365,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-mobile-v2.png",
+    "textInside": true,
+    "width": 430
+  },
+  {
+    "copyBottom": 259,
+    "fit": "contain",
+    "heroHeight": 666,
+    "imageRatioError": 0.0002507252513811453,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-mobile-v2.png",
+    "textInside": true,
+    "width": 390
+  },
+  {
+    "copyBottom": 242,
+    "fit": "contain",
+    "heroHeight": 542,
+    "imageRatioError": 0.0002522402329055984,
+    "overflow": false,
+    "source": "/cdn/shop/files/twin-signature-editorial-mobile-v2.png",
+    "textInside": true,
+    "width": 320
+  }
+]

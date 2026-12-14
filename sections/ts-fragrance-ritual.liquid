@@ -1,0 +1,44 @@
+{% capture steps %}
+  {% for block in section.blocks %}
+    {% if block.settings.heading != blank or block.settings.text != blank %}
+      <div class="signature-ritual__step" {{ block.shopify_attributes }}>
+        <span class="signature-ritual__number" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        {% if block.settings.heading != blank %}<h3>{{ block.settings.heading | escape }}</h3>{% endif %}
+        {% if block.settings.text != blank %}<p>{{ block.settings.text | escape }}</p>{% endif %}
+      </div>
+    {% endif %}
+  {% endfor %}
+{% endcapture %}{% assign steps = steps | strip %}
+{% capture heading %}
+  {% if section.settings.eyebrow != blank %}<p class="eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+  {% if section.settings.heading != blank %}<h2>{{ section.settings.heading | escape | newline_to_br }}</h2>{% endif %}
+  {% if section.settings.text != blank %}<p class="signature-ritual__intro">{{ section.settings.text | escape }}</p>{% endif %}
+{% endcapture %}{% assign heading = heading | strip %}
+{% if steps != blank or heading != blank %}
+  <div class="signature-ritual"><div class="container">
+    {% if heading != blank %}<div class="signature-ritual__heading">{{ heading }}</div>{% endif %}
+    {% if steps != blank %}<div class="signature-ritual__steps">{{ steps }}</div>{% endif %}
+  </div></div>
+{% elsif request.design_mode %}<div class="container editor-placeholder">Add a heading or ritual step.</div>{% endif %}
+{% schema %}
+{
+  "name": "Fragrance ritual",
+  "settings": [
+    { "type": "header", "content": "Section heading" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "THE SIGNATURE RITUAL" },
+    { "type": "textarea", "id": "heading", "label": "Heading", "default": "A little ritual.\nA lasting impression." },
+    { "type": "textarea", "id": "text", "label": "Description" }
+  ],
+  "blocks": [{ "type": "step", "name": "Ritual step", "settings": [
+    { "type": "header", "content": "Step text" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "textarea", "id": "text", "label": "Description" }
+  ] }],
+  "max_blocks": 4,
+  "presets": [{ "name": "Fragrance ritual", "blocks": [
+    { "type": "step", "settings": { "heading": "Find your mood", "text": "Choose a fragrance that feels like you, whether for an everyday moment or a special occasion." } },
+    { "type": "step", "settings": { "heading": "Wear it gently", "text": "Apply lightly to pulse points and let the fragrance settle naturally, without rubbing." } },
+    { "type": "step", "settings": { "heading": "Make it personal", "text": "Give your fragrance time to unfold on your skin. Your signature is yours to discover." } }
+  ] }]
+}
+{% endschema %}

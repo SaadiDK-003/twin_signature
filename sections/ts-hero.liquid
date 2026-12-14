@@ -8,6 +8,7 @@
   {% capture content %}
     {% if block.settings.eyebrow != blank %}<p class="eyebrow">{{ block.settings.eyebrow | escape }}</p>{% endif %}
     {% if block.settings.heading != blank %}{% unless has_heading %}<h1 class="hero-title">{{ block.settings.heading | escape | newline_to_br }}</h1>{% assign has_heading = true %}{% else %}<h2 class="hero-title">{{ block.settings.heading | escape | newline_to_br }}</h2>{% endunless %}{% endif %}
+    {% if block.settings.text != blank %}<p class="hero__description">{{ block.settings.text | escape }}</p>{% endif %}
     {% if block.settings.label != blank %}<a class="button" href="{{ block.settings.link | default: routes.all_products_collection_url }}">{{ block.settings.label | escape }}</a>{% endif %}
   {% endcapture %}{% assign content = content | strip %}
   {% if desktop != blank or mobile != blank or content != blank %}
@@ -22,7 +23,7 @@
   {% assign show_playback_button = true %}
 {% endif %}
 {% if slide_count > 0 %}
-<div class="hero full-width" data-slideshow data-autoplay="{{ section.settings.autoplay }}" data-slide-interval="{{ section.settings.interval }}" aria-roledescription="carousel" aria-label="Featured fragrances">
+<div class="hero full-width{% if section.settings.image_layout == 'split' %} hero--split{% elsif section.settings.image_layout == 'editorial' %} hero--editorial{% endif %}" data-slideshow data-autoplay="{{ section.settings.autoplay }}" data-slide-interval="{{ section.settings.interval }}" aria-roledescription="carousel" aria-label="Featured fragrances">
   <div class="hero__slides">{{ slides }}</div>
   {% if slide_count > 1 %}
     {% if section.settings.show_navigation %}<button type="button" class="hero-arrow hero-arrow--previous" data-slide-step="-1" aria-label="Previous slide">{% render 'ts-icon', name: 'chevron' %}</button><button type="button" class="hero-arrow hero-arrow--next" data-slide-step="1" aria-label="Next slide">{% render 'ts-icon', name: 'chevron' %}</button>{% endif %}
@@ -41,6 +42,31 @@
 {
   "name": "Signature slideshow",
   "settings": [
+    {
+      "type": "header",
+      "content": "Slide layout"
+    },
+    {
+      "type": "select",
+      "id": "image_layout",
+      "label": "Image layout",
+      "options": [
+        {
+          "value": "background",
+          "label": "Full-width background"
+        },
+        {
+          "value": "split",
+          "label": "Product photo beside text"
+        },
+        {
+          "value": "editorial",
+          "label": "Editorial campaign image"
+        }
+      ],
+      "default": "background",
+      "info": "Choose the split layout for square bottle and box photography."
+    },
     {
       "type": "header",
       "content": "Slideshow playback"
@@ -105,6 +131,11 @@
           "id": "heading",
           "label": "Heading",
           "default": "Explore Your\nSignature Scent"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Description"
         },
         {
           "type": "header",

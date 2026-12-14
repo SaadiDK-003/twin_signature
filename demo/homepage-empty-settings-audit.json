@@ -1,0 +1,142 @@
+[
+  {
+    "overflow": false,
+    "sections": [
+      {
+        "height": 249,
+        "name": "heading_only"
+      },
+      {
+        "height": 217,
+        "name": "paragraph_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_story"
+      },
+      {
+        "height": 0,
+        "name": "empty_ritual"
+      },
+      {
+        "height": 281,
+        "name": "questions_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_faq"
+      }
+    ],
+    "storyColumns": [
+      "1361px",
+      "1361px"
+    ],
+    "visibleQuestions": 1,
+    "width": 1440
+  },
+  {
+    "overflow": false,
+    "sections": [
+      {
+        "height": 232,
+        "name": "heading_only"
+      },
+      {
+        "height": 217,
+        "name": "paragraph_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_story"
+      },
+      {
+        "height": 0,
+        "name": "empty_ritual"
+      },
+      {
+        "height": 281,
+        "name": "questions_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_faq"
+      }
+    ],
+    "storyColumns": [
+      "689px",
+      "689px"
+    ],
+    "visibleQuestions": 1,
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "sections": [
+      {
+        "height": 225,
+        "name": "heading_only"
+      },
+      {
+        "height": 168,
+        "name": "paragraph_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_story"
+      },
+      {
+        "height": 0,
+        "name": "empty_ritual"
+      },
+      {
+        "height": 187,
+        "name": "questions_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_faq"
+      }
+    ],
+    "storyColumns": [
+      "1fr",
+      "1fr"
+    ],
+    "visibleQuestions": 1,
+    "width": 390
+  },
+  {
+    "overflow": false,
+    "sections": [
+      {
+        "height": 225,
+        "name": "heading_only"
+      },
+      {
+        "height": 168,
+        "name": "paragraph_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_story"
+      },
+      {
+        "height": 0,
+        "name": "empty_ritual"
+      },
+      {
+        "height": 187,
+        "name": "questions_only"
+      },
+      {
+        "height": 0,
+        "name": "empty_faq"
+      }
+    ],
+    "storyColumns": [
+      "1fr",
+      "1fr"
+    ],
+    "visibleQuestions": 1,
+    "width": 320
+  }
+]

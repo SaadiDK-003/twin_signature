@@ -1,0 +1,40 @@
+{% capture cards %}{% for block in section.blocks %}{% assign group = block.settings.collection %}
+  {% assign card_title = block.settings.title | default: group.title %}
+  {% if card_title != blank %}<a class="collection-link{% if block.settings.image != blank %} collection-link--image{% endif %}" href="{{ group.url | default: block.settings.link | default: routes.all_products_collection_url }}" {{ block.shopify_attributes }}>
+    {% if block.settings.image != blank %}<span class="collection-link__image">{% render 'ts-media', image: block.settings.image, alt: block.settings.image.alt, width: 1000, height: 1250, sizes: '(min-width: 1500px) 440px, (min-width: 600px) 30vw, 42vw' %}</span>{% endif %}
+    <div class="collection-link__body">
+    <span class="collection-link__number" aria-hidden="true">0{{ forloop.index }}</span>
+    <h3>{{ card_title | escape }}</h3>
+    {% if block.settings.text != blank %}<p>{{ block.settings.text | escape }}</p>{% endif %}
+    {% if section.settings.link_label != blank %}<span class="collection-link__cta">{{ section.settings.link_label | escape }} <span aria-hidden="true">↗</span></span>{% endif %}
+    </div>
+  </a>{% endif %}
+{% endfor %}{% endcapture %}{% assign cards = cards | strip %}
+{% if cards != blank %}<div class="collection-discovery"><div class="container">
+  {% render 'ts-section-heading', heading: section.settings.heading, subtitle: section.settings.subtitle %}
+  <div class="collection-discovery__grid">{{ cards }}</div>
+</div></div>{% elsif request.design_mode %}<div class="container editor-placeholder">Add a collection or collection title.</div>{% endif %}
+{% schema %}
+{
+  "name": "Collection links",
+  "settings": [
+    { "type": "header", "content": "Heading" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Find Your Kind of Signature" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle" },
+    { "type": "header", "content": "Collection link" },
+    { "type": "text", "id": "link_label", "label": "Link text", "default": "Explore fragrances", "info": "Leave empty to hide the link caption. The collection card remains clickable." }
+  ],
+  "blocks": [{ "type": "collection", "name": "Collection", "settings": [
+    { "type": "header", "content": "Collection and link" },
+    { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "url", "id": "link", "label": "Fallback link" },
+    { "type": "header", "content": "Campaign image" },
+    { "type": "image_picker", "id": "image", "label": "Image", "info": "Portrait 4:5 artwork works best. Leave empty for a text-only card. This image is independent of the products and collection cover." },
+    { "type": "header", "content": "Collection text" },
+    { "type": "text", "id": "title", "label": "Title", "info": "Leave empty to use the collection name." },
+    { "type": "textarea", "id": "text", "label": "Description" }
+  ] }],
+  "max_blocks": 4,
+  "presets": [{ "name": "Collection links" }]
+}
+{% endschema %}

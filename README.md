@@ -159,3 +159,52 @@ Visit our [CONTRIBUTING.md](./CONTRIBUTING.md) for a detailed overview of our pr
 
 Skeleton Theme is open-sourced under the [MIT](./LICENSE.md) License.
 # twin_signature
+
+## Managing the client collection
+
+The active collection contains Royal Aura, Black Dynasty, Crown Elite, Queenéa,
+and Her Majesty. Each has one Size option, 50 mL. The opening quantity of five
+per product is test stock; replace it with the client's actual inventory before
+launch. The former eight placeholder products are archived in Shopify.
+
+Manage prices, inventory, descriptions and photos in Shopify **Products**.
+The pinned product metafields **Inspired by**, **Original retail price** (whole
+PKR), and **Gender** supply the fragrance details. The approximate original
+fragrance reference is shown only on full product pages and is separate from
+Shopify's selling price and compare-at price. Blank metafields are hidden.
+
+The **Women Perfumes**, **Men Colognes**, and **Unisex Perfumes** tags populate
+their respective collections automatically.
+
+In the theme editor, the homepage's Signature slideshow, Brand story, Perfume
+carousel and Collection links sections can be edited, reordered, shown or hidden.
+The Editorial campaign image layout preserves the full photo proportions, using
+the desktop artwork on tablet/desktop and the portrait artwork below 600 px.
+Empty headings, descriptions and button labels remove their markup. The earlier
+photo-heavy sections are disabled and remain available for future use.
+
+Campaign artwork and generation prompts are saved in `demo/brand-artwork/`.
+Native Shopify Files supply responsive versions of those images on the store.
+
+The homepage also includes **Fragrance ritual** and **Homepage FAQ** sections.
+Edit their heading fields and individual step/question blocks in the theme
+editor. FAQ entries require both a question and an answer; incomplete entries
+are omitted. Completely empty story, ritual and FAQ sections take up no space.
+Brand story offers a **Use dark and gold presentation** setting. Editorial
+stories with only a heading or body automatically use a single column.
+
+The collection displays up to five products together on wide desktop screens.
+At narrower widths, use the visible previous/next controls or swipe the product
+row. Product prices and collection link captions share aligned baselines.
+Responsive layout checks are recorded in `demo/homepage-responsive-audit.json`
+and empty-field checks in `demo/homepage-empty-settings-audit.json`.
+
+Each **Collection links > Collection** block now includes a **Campaign image**
+picker. These photographs are independent of product photos and collection
+covers. Clear the image to use a text-only card. The default artwork uses rose
+and silk for For Her, wood and leather for For Him, and amber glass and stone
+for For Everyone. These are campaign moods, not fragrance ingredient claims.
+Desktop and tablet use aligned image cards; phones use compact image/text rows.
+The mobile campaign hero trims excess headroom while preserving both bottles.
+The source artwork and built-in generation prompt set are saved in
+`demo/brand-artwork/collection-prompts-v1.json` and adjacent PNG files.

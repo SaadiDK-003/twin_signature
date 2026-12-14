@@ -1,0 +1,167 @@
+[
+  {
+    "captionBaselineSpread": 0,
+    "cardContentContained": true,
+    "cardHeights": [
+      705,
+      705,
+      705
+    ],
+    "heroCopyBottom": 593,
+    "heroCopyInside": true,
+    "heroHeight": 794,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 1920
+  },
+  {
+    "captionBaselineSpread": 0,
+    "cardContentContained": true,
+    "cardHeights": [
+      701,
+      701,
+      701
+    ],
+    "heroCopyBottom": 485,
+    "heroCopyInside": true,
+    "heroHeight": 594,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "captionBaselineSpread": 0,
+    "cardContentContained": true,
+    "cardHeights": [
+      551,
+      551,
+      551
+    ],
+    "heroCopyBottom": 317,
+    "heroCopyInside": true,
+    "heroHeight": 421,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "captionBaselineSpread": 0,
+    "cardContentContained": true,
+    "cardHeights": [
+      441,
+      441,
+      441
+    ],
+    "heroCopyBottom": 263,
+    "heroCopyInside": true,
+    "heroHeight": 314,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "captionBaselineSpread": 0,
+    "cardContentContained": true,
+    "cardHeights": [
+      382,
+      382,
+      382
+    ],
+    "heroCopyBottom": 208,
+    "heroCopyInside": true,
+    "heroHeight": 244,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 600
+  },
+  {
+    "captionBaselineSpread": null,
+    "cardContentContained": true,
+    "cardHeights": [
+      190,
+      190,
+      190
+    ],
+    "heroCopyBottom": 290,
+    "heroCopyInside": true,
+    "heroHeight": 764,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 599
+  },
+  {
+    "captionBaselineSpread": null,
+    "cardContentContained": true,
+    "cardHeights": [
+      190,
+      190,
+      190
+    ],
+    "heroCopyBottom": 276,
+    "heroCopyInside": true,
+    "heroHeight": 625,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 460
+  },
+  {
+    "captionBaselineSpread": null,
+    "cardContentContained": true,
+    "cardHeights": [
+      190,
+      190,
+      190
+    ],
+    "heroCopyBottom": 272,
+    "heroCopyInside": true,
+    "heroHeight": 595,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 430
+  },
+  {
+    "captionBaselineSpread": null,
+    "cardContentContained": true,
+    "cardHeights": [
+      190,
+      190,
+      190
+    ],
+    "heroCopyBottom": 259,
+    "heroCopyInside": true,
+    "heroHeight": 555,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "captionBaselineSpread": null,
+    "cardContentContained": true,
+    "cardHeights": [
+      190,
+      190,
+      190
+    ],
+    "heroCopyBottom": 249,
+    "heroCopyInside": true,
+    "heroHeight": 525,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 360
+  },
+  {
+    "captionBaselineSpread": null,
+    "cardContentContained": true,
+    "cardHeights": [
+      190,
+      190,
+      211
+    ],
+    "heroCopyBottom": 242,
+    "heroCopyInside": true,
+    "heroHeight": 485,
+    "imagesReady": true,
+    "overflow": false,
+    "width": 320
+  }
+]
