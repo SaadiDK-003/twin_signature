@@ -4,7 +4,7 @@
 {% assign rendered_count = selected_products.size | at_most: section.settings.limit %}
 <div class="container section-space popular-section{% if rendered_count <= 5 %} collection-carousel--all-visible{% endif %}" data-carousel style="--featured-columns:{{ rendered_count | at_most: 5 }}">
   {% render 'ts-section-heading', heading: section.settings.heading, subtitle: section.settings.subtitle %}
-  <div class="carousel-wrap"><div class="product-carousel" data-carousel-track>{% for item in selected_products limit: section.settings.limit %}{% render 'ts-product-card', product: item %}{% endfor %}</div></div>
+  <div class="carousel-wrap"><div class="product-carousel" data-carousel-track>{% for item in selected_products limit: section.settings.limit %}{% render 'ts-product-card', product: item, launch_label: section.settings.launch_label %}{% endfor %}</div></div>
   {% capture footer %}
     {% if group != blank and section.settings.view_all_label != blank %}<a class="button" href="{{ group.url }}">{{ section.settings.view_all_label | escape }}</a>{% endif %}
     {% if rendered_count > 1 %}<div class="collection-carousel__controls" role="group" aria-label="Collection navigation"><button class="carousel-arrow previous" data-carousel-step="-1" aria-label="Previous products">{% render 'ts-icon', name: 'chevron' %}</button><button class="carousel-arrow next" data-carousel-step="1" aria-label="Next products">{% render 'ts-icon', name: 'chevron' %}</button></div>{% endif %}
@@ -16,6 +16,12 @@
 {
   "name": "Perfume carousel",
   "settings": [
+    {
+      "type": "text",
+      "id": "launch_label",
+      "label": "Launch price label",
+      "info": "Shown above discounted prices. Leave empty to hide."
+    },
     {
       "type": "header",
       "content": "Heading"

@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "general": {
     "404": "Not found",
@@ -71,6 +80,16 @@
       "title": "Title",
       "subtitle": "Subtitle",
       "normal": "Normal text"
-    },
+    }
+  },
+  "whatsapp": {
+    "name": "WhatsApp contact",
+    "enabled": "Show floating WhatsApp button",
+    "number": "WhatsApp number",
+    "number_help": "Include the country code. Replace the example number with your business number before enabling.",
+    "message": "Prefilled message"
+  },
+  "hero_layout": {
+    "showcase": "Collection showcase"
   }
 }

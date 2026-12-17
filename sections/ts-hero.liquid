@@ -1,10 +1,11 @@
 {% assign slide_count = 0 %}{% assign has_heading = false %}
 {% capture slides %}{% for block in section.blocks %}
   {% assign loading = 'lazy' %}{% if slide_count == 0 %}{% assign loading = 'eager' %}{% endif %}
+  {% assign desktop_width = 1920 %}{% assign desktop_height = 750 %}{% assign mobile_width = 750 %}{% assign mobile_height = 1050 %}{% if section.settings.image_layout == 'showcase' %}{% assign desktop_width = 1536 %}{% assign desktop_height = 1024 %}{% assign mobile_width = 1536 %}{% assign mobile_height = 1024 %}{% endif %}
   {% assign mobile_image = block.settings.mobile_image | default: block.settings.image %}
   {% assign mobile_fallback = block.settings.mobile_fallback | default: block.settings.fallback %}
-  {% capture desktop %}{% render 'ts-media', image: block.settings.image, fallback: block.settings.fallback, loading: loading, width: 1920, height: 750, alt: block.settings.heading, sizes: '100vw' %}{% endcapture %}{% assign desktop = desktop | strip %}
-  {% capture mobile %}{% render 'ts-media', image: mobile_image, fallback: mobile_fallback, loading: loading, width: 750, height: 1050, alt: block.settings.heading, sizes: '100vw' %}{% endcapture %}{% assign mobile = mobile | strip %}
+  {% capture desktop %}{% render 'ts-media', image: block.settings.image, fallback: block.settings.fallback, loading: loading, width: desktop_width, height: desktop_height, alt: block.settings.heading, sizes: '100vw' %}{% endcapture %}{% assign desktop = desktop | strip %}
+  {% capture mobile %}{% render 'ts-media', image: mobile_image, fallback: mobile_fallback, loading: loading, width: mobile_width, height: mobile_height, alt: block.settings.heading, sizes: '100vw' %}{% endcapture %}{% assign mobile = mobile | strip %}
   {% capture content %}
     {% if block.settings.eyebrow != blank %}<p class="eyebrow">{{ block.settings.eyebrow | escape }}</p>{% endif %}
     {% if block.settings.heading != blank %}{% unless has_heading %}<h1 class="hero-title">{{ block.settings.heading | escape | newline_to_br }}</h1>{% assign has_heading = true %}{% else %}<h2 class="hero-title">{{ block.settings.heading | escape | newline_to_br }}</h2>{% endunless %}{% endif %}
@@ -23,7 +24,7 @@
   {% assign show_playback_button = true %}
 {% endif %}
 {% if slide_count > 0 %}
-<div class="hero full-width{% if section.settings.image_layout == 'split' %} hero--split{% elsif section.settings.image_layout == 'editorial' %} hero--editorial{% endif %}" data-slideshow data-autoplay="{{ section.settings.autoplay }}" data-slide-interval="{{ section.settings.interval }}" aria-roledescription="carousel" aria-label="Featured fragrances">
+<div class="hero full-width{% if section.settings.image_layout == 'split' %} hero--split{% elsif section.settings.image_layout == 'editorial' %} hero--editorial{% elsif section.settings.image_layout == 'showcase' %} hero--showcase{% endif %}" data-slideshow data-autoplay="{{ section.settings.autoplay }}" data-slide-interval="{{ section.settings.interval }}" aria-roledescription="carousel" aria-label="Featured fragrances">
   <div class="hero__slides">{{ slides }}</div>
   {% if slide_count > 1 %}
     {% if section.settings.show_navigation %}<button type="button" class="hero-arrow hero-arrow--previous" data-slide-step="-1" aria-label="Previous slide">{% render 'ts-icon', name: 'chevron' %}</button><button type="button" class="hero-arrow hero-arrow--next" data-slide-step="1" aria-label="Next slide">{% render 'ts-icon', name: 'chevron' %}</button>{% endif %}
@@ -62,6 +63,10 @@
         {
           "value": "editorial",
           "label": "Editorial campaign image"
+        },
+        {
+          "value": "showcase",
+          "label": "t:hero_layout.showcase"
         }
       ],
       "default": "background",

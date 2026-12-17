@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "type": "footer",
   "name": "t:general.footer",
@@ -5,10 +14,10 @@
     "footer": {
       "type": "footer",
       "blocks": {
-        "forms_inline_bNbyex": {
+        "forms_inline_client": {
           "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
           "settings": {
-            "form_id": "1264427",
+            "form_id": "1315393",
             "text_color": "#201c16",
             "button_background_color": "#c49b56",
             "button_label_color": "#241c10",
@@ -27,54 +36,54 @@
           "settings": {
             "giveaway_enabled": true,
             "giveaway_preview": false,
-            "giveaway_form_source": "shopify_forms",
             "giveaway_campaign": "signature-giveaway",
+            "giveaway_end": "",
             "giveaway_home_only": true,
             "giveaway_mobile": true,
             "giveaway_delay": 8,
             "giveaway_repeat_days": "7",
             "giveaway_teaser": true,
             "giveaway_teaser_label": "Win your signature",
+            "giveaway_show_image": true,
+            "giveaway_image": "shopify://shop_images/Royal_Aura_Blue_Bottle_and_Box.png",
+            "giveaway_image_caption": "Beyond fragrance.",
+            "giveaway_form_source": "shopify_forms",
             "giveaway_eyebrow": "THE SIGNATURE GIVEAWAY",
             "giveaway_heading": "Your next signature, on us.",
             "giveaway_text": "A beautiful fragrance. A little everyday luxury. Enter for a chance to find your new signature scent.",
             "giveaway_prize": "A signature scent, just for you.",
-            "giveaway_end": "",
-            "giveaway_button": "Enter the giveaway",
-            "giveaway_success_heading": "You’re on the list.",
-            "giveaway_success_text": "Thank you for joining us. Look out for giveaway updates in your inbox.",
-            "giveaway_success_button": "Continue shopping",
-            "giveaway_decline": "Maybe next time",
             "giveaway_consent": "I agree to receive giveaway updates and marketing emails from Twin Signature. I can unsubscribe at any time.",
             "giveaway_terms_url": "",
             "giveaway_terms_label": "View giveaway rules",
-            "giveaway_show_image": true,
-            "giveaway_image_caption": "Beyond fragrance.",
-            "giveaway_image": "shopify://shop_images/Royal_Aura_Blue_Bottle_and_Box.png"
+            "giveaway_button": "Enter the giveaway",
+            "giveaway_decline": "Maybe next time",
+            "giveaway_success_heading": "You’re on the list.",
+            "giveaway_success_text": "Thank you for joining us. Look out for giveaway updates in your inbox.",
+            "giveaway_success_button": "Continue shopping"
           }
         }
       },
       "block_order": [
-        "forms_inline_bNbyex",
+        "forms_inline_client",
         "giveaway"
       ],
       "settings": {
-        "information_menu": "twin-signature-information",
+        "show_brand": true,
         "description": "Twin Signature was founded on the belief that perfume is more than a finishing touch—it's a personal expression of who you are.",
-        "newsletter_text": "Subscribe to our newsletter for new arrivals, fragrance stories, and special offers.",
+        "show_social": true,
         "instagram": "",
         "facebook": "",
-        "show_payment_icons": true,
-        "show_sample_payment_icons": true,
-        "show_brand": true,
-        "show_social": true,
         "show_useful_links": true,
         "useful_heading": "Useful Links",
         "show_information": true,
         "information_heading": "Information",
+        "information_menu": "twin-signature-information",
         "show_newsletter": true,
         "newsletter_heading": "Newsletter",
+        "newsletter_text": "Subscribe to our newsletter for new arrivals, fragrance stories, and special offers.",
         "subscribe_label": "Subscribe",
+        "show_payment_icons": true,
+        "show_sample_payment_icons": true,
         "copyright_text": "All rights reserved.",
         "show_localization": true
       }

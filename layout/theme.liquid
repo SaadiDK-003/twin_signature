@@ -41,6 +41,7 @@
     </dialog>
     <div class="toast" role="status" aria-live="polite" data-toast></div>
     {% if settings.newsletter_popup %}{% render 'ts-newsletter-popup' %}{% endif %}
+    {% render 'ts-whatsapp' %}
     <script type="application/json" id="SignatureConfig">{"root":{{ routes.root_url | json }},"currency":{{ cart.currency.iso_code | default: shop.currency | json }},"locale":{{ request.locale.iso_code | json }},"cartType":{{ settings.cart_type | default: 'drawer' | json }},"cartUrl":{{ routes.cart_url | json }}}</script>
   </body>
 </html>

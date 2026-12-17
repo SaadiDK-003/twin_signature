@@ -1,13 +1,16 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
       "type": "ts-hero",
-      "settings": {
-        "autoplay": false,
-        "image_layout": "editorial",
-        "show_playback_button": false,
-        "show_navigation": false
-      },
       "blocks": {
         "0": {
           "type": "slide",
@@ -15,54 +18,56 @@
             "eyebrow": "TWIN SIGNATURE · EAU DE PARFUM",
             "heading": "A signature.\nEntirely yours.",
             "text": "Discover a fragrance that becomes part of your story.",
-            "image": "shopify://shop_images/twin-signature-editorial-hero-v1.png",
-            "mobile_image": "shopify://shop_images/twin-signature-editorial-mobile-v2.png",
-            "fallback": "",
-            "mobile_fallback": "",
-            "label": "Discover the collection",
+            "image": "",
+            "mobile_image": "",
+            "fallback": "twin-signature-five-bottle-preview-v1.webp",
+            "mobile_fallback": "twin-signature-five-bottle-preview-v1.webp",
+            "label": "Shop Now",
             "link": "/collections/all"
           }
         }
       },
       "block_order": [
         "0"
-      ]
+      ],
+      "settings": {
+        "image_layout": "showcase",
+        "autoplay": false,
+        "show_playback_button": false,
+        "show_navigation": false
+      }
     },
     "categories": {
       "type": "ts-collection-banners",
-      "settings": {
-        "product_photos": true,
-        "show_count": true
-      },
       "blocks": {
         "0": {
           "type": "collection",
           "settings": {
-            "title": "For Her",
             "collection": "women-perfumes",
-            "fallback": "",
+            "title": "For Her",
             "link": "/collections/women-perfumes",
-            "image": "shopify://shop_images/QUEENEA_Perfume_Bottle_and_Box-2.png"
+            "image": "shopify://shop_images/QUEENEA_Perfume_Bottle_and_Box-2.png",
+            "fallback": ""
           }
         },
         "1": {
           "type": "collection",
           "settings": {
-            "title": "For Him",
             "collection": "men-colognes",
-            "fallback": "",
+            "title": "For Him",
             "link": "/collections/men-colognes",
-            "image": "shopify://shop_images/Black_Dynasty_Perfume_Bottle_and_Box-4.png"
+            "image": "shopify://shop_images/Black_Dynasty_Perfume_Bottle_and_Box-4.png",
+            "fallback": ""
           }
         },
         "2": {
           "type": "collection",
           "settings": {
-            "title": "For Everyone",
             "collection": "unisex-perfumes",
-            "fallback": "",
+            "title": "For Everyone",
             "link": "/collections/unisex-perfumes",
-            "image": "shopify://shop_images/Royal_Aura_Blue_Bottle_and_Box.png"
+            "image": "shopify://shop_images/Crown_Elite_perfume_bottle_and_box-1.png",
+            "fallback": ""
           }
         }
       },
@@ -71,13 +76,14 @@
         "1",
         "2"
       ],
-      "disabled": true
+      "disabled": true,
+      "settings": {
+        "show_count": true,
+        "product_photos": true
+      }
     },
     "bestsellers": {
       "type": "ts-product-tabs",
-      "settings": {
-        "heading": "A Scent for Every Signature"
-      },
       "blocks": {
         "0": {
           "type": "tab",
@@ -99,8 +105,8 @@
           "type": "tab",
           "settings": {
             "label": "Unisex",
-            "products": [],
-            "collection": "unisex-perfumes"
+            "collection": "unisex-perfumes",
+            "products": []
           }
         }
       },
@@ -109,20 +115,22 @@
         "1",
         "2"
       ],
-      "disabled": true
+      "disabled": true,
+      "settings": {
+        "heading": "A Scent for Every Signature"
+      }
     },
     "film": {
       "type": "ts-video",
-      "settings": {},
-      "disabled": true
+      "disabled": true,
+      "settings": {}
     },
     "popular": {
       "type": "ts-featured-collection",
       "settings": {
-        "collection": "all",
         "heading": "The Signature Collection",
         "subtitle": "Eau de Parfum. A signature of your own.",
-        "view_all_label": "Explore all fragrances",
+        "collection": "all",
         "products": [
           "royal-aura",
           "black-dynasty",
@@ -130,36 +138,32 @@
           "queenea",
           "her-majesty"
         ],
-        "limit": 5
+        "limit": 5,
+        "view_all_label": "Shop Now",
+        "launch_label": "Launching Price"
       }
     },
     "brands": {
       "type": "ts-logos",
-      "settings": {},
-      "blocks": {},
-      "block_order": [],
-      "disabled": true
+      "disabled": true,
+      "settings": {}
     },
     "promotion": {
       "type": "ts-promotion",
+      "disabled": true,
       "settings": {
-        "end_date": "",
-        "label": "Discover Crown Elite",
-        "link": "/products/crown-elite",
+        "product": "crown-elite",
         "eyebrow": "THE SPOTLIGHT",
         "heading": "Confidence,\nbottled.",
         "text": "Discover the collection’s golden signature. A 50 mL Eau de Parfum inspired by Creed Aventus, presented in our black and gold box.",
-        "product": "crown-elite",
-        "use_starter_image": false
-      },
-      "disabled": true
+        "use_starter_image": false,
+        "end_date": "",
+        "label": "Discover Crown Elite",
+        "link": "/products/crown-elite"
+      }
     },
     "lookbook": {
       "type": "ts-fragrance-explorer",
-      "settings": {
-        "heading": "Which One Is Yours?",
-        "subtitle": "Explore the inspirations behind Twin Signature."
-      },
       "blocks": {
         "0": {
           "type": "product",
@@ -199,21 +203,23 @@
         "3",
         "4"
       ],
-      "disabled": true
+      "disabled": true,
+      "settings": {
+        "heading": "Which One Is Yours?",
+        "subtitle": "Explore the inspirations behind Twin Signature."
+      }
     },
     "testimonials": {
       "type": "ts-testimonials",
-      "settings": {},
-      "blocks": {},
-      "block_order": [],
-      "disabled": true
+      "disabled": true,
+      "settings": {}
     },
     "journal": {
       "type": "ts-blog",
+      "disabled": true,
       "settings": {
         "blog": "news"
-      },
-      "disabled": true
+      }
     },
     "intro": {
       "type": "ts-brand-story",
@@ -226,36 +232,32 @@
     },
     "discovery": {
       "type": "ts-collection-links",
-      "settings": {
-        "heading": "Find Your Kind of Signature",
-        "subtitle": ""
-      },
       "blocks": {
         "0": {
           "type": "collection",
           "settings": {
-            "title": "For Her",
             "collection": "women-perfumes",
-            "text": "An expression of you, for every moment.",
-            "image": "shopify://shop_images/twin-signature-collection-for-her-v1.png"
+            "image": "shopify://shop_images/twin-signature-collection-for-her-v1.png",
+            "title": "For Her",
+            "text": "An expression of you, for every moment."
           }
         },
         "1": {
           "type": "collection",
           "settings": {
-            "title": "For Him",
             "collection": "men-colognes",
-            "text": "A personal signature, wherever the day takes you.",
-            "image": "shopify://shop_images/twin-signature-collection-for-him-v1.png"
+            "image": "shopify://shop_images/twin-signature-collection-for-him-v1.png",
+            "title": "For Him",
+            "text": "A personal signature, wherever the day takes you."
           }
         },
         "2": {
           "type": "collection",
           "settings": {
-            "title": "For Everyone",
             "collection": "unisex-perfumes",
-            "text": "Fragrance without boundaries. Wear it your way.",
-            "image": "shopify://shop_images/twin-signature-collection-for-everyone-v1.png"
+            "image": "shopify://shop_images/twin-signature-collection-for-everyone-v1.png",
+            "title": "For Everyone",
+            "text": "Fragrance without boundaries. Wear it your way."
           }
         }
       },
@@ -263,27 +265,26 @@
         "0",
         "1",
         "2"
-      ]
+      ],
+      "settings": {
+        "heading": "Find Your Kind of Signature",
+        "subtitle": ""
+      }
     },
     "story": {
       "type": "ts-brand-story",
       "settings": {
         "layout": "editorial",
+        "dark_style": true,
         "eyebrow": "THE TWIN SIGNATURE STORY",
         "heading": "More than fragrance.\nA personal signature.",
         "text": "We believe perfume is more than a finishing touch. It’s a personal expression of who you are — and the impression you leave behind.",
         "button_label": "Our story",
-        "link": "/pages/about-us",
-        "dark_style": true
+        "link": "/pages/about-us"
       }
     },
     "ritual": {
       "type": "ts-fragrance-ritual",
-      "settings": {
-        "eyebrow": "THE SIGNATURE RITUAL",
-        "heading": "A little ritual.\nAn everyday signature.",
-        "text": "Take a moment. Find your fragrance. Make it yours."
-      },
       "blocks": {
         "discover": {
           "type": "step",
@@ -311,17 +312,15 @@
         "discover",
         "wear",
         "personal"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "THE SIGNATURE RITUAL",
+        "heading": "A little ritual.\nAn everyday signature.",
+        "text": "Take a moment. Find your fragrance. Make it yours."
+      }
     },
     "faq": {
       "type": "ts-home-faq",
-      "settings": {
-        "eyebrow": "A FEW THINGS TO KNOW",
-        "heading": "Before you find\nyour signature.",
-        "text": "A little guidance for choosing and caring for your fragrance.",
-        "link_label": "Talk to us",
-        "link": "/pages/contact-us"
-      },
       "blocks": {
         "inspiration": {
           "type": "question",
@@ -357,7 +356,14 @@
         "size",
         "choose",
         "care"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "A FEW THINGS TO KNOW",
+        "heading": "Before you find\nyour signature.",
+        "text": "A little guidance for choosing and caring for your fragrance.",
+        "link_label": "Talk to us",
+        "link": "/pages/contact-us"
+      }
     }
   },
   "order": [

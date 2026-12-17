@@ -264,5 +264,28 @@
         "default": "#181818"
       }
     ]
+  },
+  {
+    "name": "t:whatsapp.name",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "whatsapp_enabled",
+        "label": "t:whatsapp.enabled",
+        "default": false
+      },
+      {
+        "type": "text",
+        "id": "whatsapp_number",
+        "label": "t:whatsapp.number",
+        "info": "t:whatsapp.number_help"
+      },
+      {
+        "type": "textarea",
+        "id": "whatsapp_message",
+        "label": "t:whatsapp.message",
+        "default": "Hello Twin Signature, I would like help choosing a fragrance."
+      }
+    ]
   }
 ]

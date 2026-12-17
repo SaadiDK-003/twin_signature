@@ -2,35 +2,38 @@
   {
     "handle": "royal-aura",
     "title": "Royal Aura",
-    "gender": "Unisex",
+    "gender": "Men",
     "inspired_by": "Baccarat Rouge 540",
     "price": 2499,
     "original_retail_price": 99465,
     "size": "50 mL",
     "test_quantity": 5,
-    "image": "Royal_Aura_Blue_Bottle_and_Box.png"
+    "image": "Royal_Aura_Blue_Bottle_and_Box.png",
+    "compare_at_price": 2999
   },
   {
     "handle": "black-dynasty",
     "title": "Black Dynasty",
     "gender": "Men",
     "inspired_by": "Tom Ford Ombré Leather",
-    "price": 2999,
+    "price": 2499,
     "original_retail_price": 45588,
     "size": "50 mL",
     "test_quantity": 5,
-    "image": "Black_Dynasty_Perfume_Bottle_and_Box-4.png"
+    "image": "Black_Dynasty_Perfume_Bottle_and_Box-4.png",
+    "compare_at_price": 2999
   },
   {
     "handle": "crown-elite",
     "title": "Crown Elite",
-    "gender": "Men",
+    "gender": "Unisex",
     "inspired_by": "Creed Aventus",
     "price": 2499,
     "original_retail_price": 107754,
     "size": "50 mL",
     "test_quantity": 5,
-    "image": "Crown_Elite_perfume_bottle_and_box-1.png"
+    "image": "Crown_Elite_perfume_bottle_and_box-1.png",
+    "compare_at_price": 2999
   },
   {
     "handle": "queenea",
@@ -41,7 +44,8 @@
     "original_retail_price": 38128,
     "size": "50 mL",
     "test_quantity": 5,
-    "image": "QUEENEA_Perfume_Bottle_and_Box-2.png"
+    "image": "QUEENEA_Perfume_Bottle_and_Box-2.png",
+    "compare_at_price": 2999
   },
   {
     "handle": "her-majesty",
@@ -52,6 +56,7 @@
     "original_retail_price": 51114,
     "size": "50 mL",
     "test_quantity": 5,
-    "image": "Her_Majesty_Ruby_Perfume_Set-3.png"
+    "image": "Her_Majesty_Ruby_Perfume_Set-3.png",
+    "compare_at_price": 2999
   }
 ]

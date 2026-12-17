@@ -1,0 +1,53 @@
+{
+  "mode": "Built-in image_gen",
+  "purpose": "Square artwork for full-frame hover and gallery fit",
+  "assets": [
+    {
+      "handle": "royal-aura",
+      "title": "ROYAL AURA",
+      "inspired": "Baccarat Rouge 540",
+      "reference": "/var/www/html/Shopify_Projects/twin-signature/demo/product-posters/royal-aura-campaign-v1.png",
+      "prompt": "Use case: precise-object-edit / campaign layout adaptation. Recompose the supplied portrait perfume campaign into a genuinely SQUARE 1:1, full-bleed premium ecommerce campaign image. This is a new layout for square product-card hover frames and square product galleries. Preserve the exact bottle, cap, glass color, bottle label, black/gold box and Twin Signature branding and AM emblem from the supplied image. Preserve its rich silk backdrop palette and gold side lighting. Do not paste a portrait poster inside a square; rearrange all graphic elements into a balanced square composition that reaches all four edges. Bottle and box should both be fully visible, large and sharp in the lower/central two thirds, with readable accurate labels. Make a cleaner hierarchy: small Twin Signature script logo at top; large gold serif product name below; one italic inspiration line; bottle-and-box composition; very restrained bottom line 'EAU DE PARFUM · 50 mL' and tiny 'BEYOND FRAGRANCE'. Leave clean safe margins around all wording and subjects. Remove the reference's vertical icon/caption column, feature claims, new-launch copy, live-now banner, play icon and circular badges to make room for the product in a square. Keep only the precise specified text and branding. No price, no extra benefit claims, no border, no letterboxing, no stretching, no cropped bottle, no cropped box, no watermark. Photorealistic product campaign, exquisite black/gold typography and realistic materials. Exact product headline: 'ROYAL AURA'. Exact inspiration line: 'Inspired by Baccarat Rouge 540'.",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-583e46c9-6ecd-4bb9-a878-2cf8135e4aad.png",
+      "path": "demo/product-posters/royal-aura-campaign-square-v2.png"
+    },
+    {
+      "handle": "black-dynasty",
+      "title": "BLACK DYNASTY",
+      "inspired": "Tom Ford Ombré Leather",
+      "reference": "/var/www/html/Shopify_Projects/twin-signature/demo/product-posters/black-dynasty-campaign-v1.png",
+      "prompt": "Use case: precise-object-edit / campaign layout adaptation. Recompose the supplied portrait perfume campaign into a genuinely SQUARE 1:1, full-bleed premium ecommerce campaign image. This is a new layout for square product-card hover frames and square product galleries. Preserve the exact bottle, cap, glass color, bottle label, black/gold box and Twin Signature branding and AM emblem from the supplied image. Preserve its rich silk backdrop palette and gold side lighting. Do not paste a portrait poster inside a square; rearrange all graphic elements into a balanced square composition that reaches all four edges. Bottle and box should both be fully visible, large and sharp in the lower/central two thirds, with readable accurate labels. Make a cleaner hierarchy: small Twin Signature script logo at top; large gold serif product name below; one italic inspiration line; bottle-and-box composition; very restrained bottom line 'EAU DE PARFUM · 50 mL' and tiny 'BEYOND FRAGRANCE'. Leave clean safe margins around all wording and subjects. Remove the reference's vertical icon/caption column, feature claims, new-launch copy, live-now banner, play icon and circular badges to make room for the product in a square. Keep only the precise specified text and branding. No price, no extra benefit claims, no border, no letterboxing, no stretching, no cropped bottle, no cropped box, no watermark. Photorealistic product campaign, exquisite black/gold typography and realistic materials. Exact product headline: 'BLACK DYNASTY'. Exact inspiration line: 'Inspired by Tom Ford Ombré Leather'.",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-04971dae-a6d5-4cac-b4b5-bb828c3b8123.png",
+      "path": "demo/product-posters/black-dynasty-campaign-square-v2.png"
+    },
+    {
+      "handle": "crown-elite",
+      "title": "CROWN ELITE",
+      "inspired": "Creed Aventus",
+      "reference": "/var/www/html/Shopify_Projects/twin-signature/demo/product-posters/crown-elite-campaign-v1.png",
+      "prompt": "Use case: precise-object-edit / campaign layout adaptation. Recompose the supplied portrait perfume campaign into a genuinely SQUARE 1:1, full-bleed premium ecommerce campaign image. This is a new layout for square product-card hover frames and square product galleries. Preserve the exact bottle, cap, glass color, bottle label, black/gold box and Twin Signature branding and AM emblem from the supplied image. Preserve its rich silk backdrop palette and gold side lighting. Do not paste a portrait poster inside a square; rearrange all graphic elements into a balanced square composition that reaches all four edges. Bottle and box should both be fully visible, large and sharp in the lower/central two thirds, with readable accurate labels. Make a cleaner hierarchy: small Twin Signature script logo at top; large gold serif product name below; one italic inspiration line; bottle-and-box composition; very restrained bottom line 'EAU DE PARFUM · 50 mL' and tiny 'BEYOND FRAGRANCE'. Leave clean safe margins around all wording and subjects. Remove the reference's vertical icon/caption column, feature claims, new-launch copy, live-now banner, play icon and circular badges to make room for the product in a square. Keep only the precise specified text and branding. No price, no extra benefit claims, no border, no letterboxing, no stretching, no cropped bottle, no cropped box, no watermark. Photorealistic product campaign, exquisite black/gold typography and realistic materials. Exact product headline: 'CROWN ELITE'. Exact inspiration line: 'Inspired by Creed Aventus'.",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-f693e2d2-6b56-46ce-a5d4-5c178dad2607.png",
+      "path": "demo/product-posters/crown-elite-campaign-square-v2.png"
+    },
+    {
+      "handle": "queenea",
+      "title": "QUEENÉA",
+      "inspired": "Versace Bright Crystal",
+      "reference": "/var/www/html/Shopify_Projects/twin-signature/demo/product-posters/queenea-campaign-v1.png",
+      "prompt": "Use case: precise-object-edit / campaign layout adaptation. Recompose the supplied portrait perfume campaign into a genuinely SQUARE 1:1, full-bleed premium ecommerce campaign image. This is a new layout for square product-card hover frames and square product galleries. Preserve the exact bottle, cap, glass color, bottle label, black/gold box and Twin Signature branding and AM emblem from the supplied image. Preserve its rich silk backdrop palette and gold side lighting. Do not paste a portrait poster inside a square; rearrange all graphic elements into a balanced square composition that reaches all four edges. Bottle and box should both be fully visible, large and sharp in the lower/central two thirds, with readable accurate labels. Make a cleaner hierarchy: small Twin Signature script logo at top; large gold serif product name below; one italic inspiration line; bottle-and-box composition; very restrained bottom line 'EAU DE PARFUM · 50 mL' and tiny 'BEYOND FRAGRANCE'. Leave clean safe margins around all wording and subjects. Remove the reference's vertical icon/caption column, feature claims, new-launch copy, live-now banner, play icon and circular badges to make room for the product in a square. Keep only the precise specified text and branding. No price, no extra benefit claims, no border, no letterboxing, no stretching, no cropped bottle, no cropped box, no watermark. Photorealistic product campaign, exquisite black/gold typography and realistic materials. Exact product headline: 'QUEENÉA'. Exact inspiration line: 'Inspired by Versace Bright Crystal'.",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-a766fee2-7fda-4579-80fe-b44f2fef8600.png",
+      "path": "demo/product-posters/queenea-campaign-square-v2.png"
+    },
+    {
+      "handle": "her-majesty",
+      "title": "HER MAJESTY",
+      "inspired": "YSL Libre",
+      "reference": "/home/saad/Downloads/PHOTO-2026-12-14-18-35-46.jpg",
+      "prompt": "Use case: precise-object-edit / campaign layout adaptation. Recompose the supplied portrait perfume campaign into a genuinely SQUARE 1:1, full-bleed premium ecommerce campaign image. This is a new layout for square product-card hover frames and square product galleries. Preserve the exact bottle, cap, glass color, bottle label, black/gold box and Twin Signature branding and AM emblem from the supplied image. Preserve its rich silk backdrop palette and gold side lighting. Do not paste a portrait poster inside a square; rearrange all graphic elements into a balanced square composition that reaches all four edges. Bottle and box should both be fully visible, large and sharp in the lower/central two thirds, with readable accurate labels. Make a cleaner hierarchy: small Twin Signature script logo at top; large gold serif product name below; one italic inspiration line; bottle-and-box composition; very restrained bottom line 'EAU DE PARFUM · 50 mL' and tiny 'BEYOND FRAGRANCE'. Leave clean safe margins around all wording and subjects. Remove the reference's vertical icon/caption column, feature claims, new-launch copy, live-now banner, play icon and circular badges to make room for the product in a square. Keep only the precise specified text and branding. No price, no extra benefit claims, no border, no letterboxing, no stretching, no cropped bottle, no cropped box, no watermark. Photorealistic product campaign, exquisite black/gold typography and realistic materials. Exact product headline: 'HER MAJESTY'. Exact inspiration line: 'Inspired by YSL Libre'.",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-79d54e91-75dd-460e-aa7d-6427a0a4d4bb.png",
+      "path": "demo/product-posters/her-majesty-campaign-square-v2.png"
+    }
+  ],
+  "encoding_note": "Her Majesty has a visually identical JPEG encoding for replacing the native JPEG file in Shopify.",
+  "her_majesty_shopify_replacement": "demo/product-posters/her-majesty-campaign-square-v2.jpg"
+}

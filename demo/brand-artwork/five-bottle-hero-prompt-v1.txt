@@ -1,0 +1,5 @@
+Built-in image_gen; compositing preview.
+
+Create a premium landscape still life of exactly five distinct Twin Signature bottles from the supplied current product references: Royal Aura, Black Dynasty, Crown Elite, Queenéa, Her Majesty. Preserve bottle identities, labels, colors and current cap geometry. Remove all boxes. Crown Elite centered on a low travertine riser, two blue bottles left, two pink/red bottles right; staggered heights, full bottles, unobscured labels, champagne beige studio backdrop, natural sunlight, soft shadows, no extra text, price graphics or CTA. Group within central 84% of a 1536×1024 landscape.
+
+Pending: replace Her Majesty from the client’s corrected source before final hero approval.

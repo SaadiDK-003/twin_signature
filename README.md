@@ -176,6 +176,10 @@ Shopify's selling price and compare-at price. Blank metafields are hidden.
 The **Women Perfumes**, **Men Colognes**, and **Unisex Perfumes** tags populate
 their respective collections automatically.
 
+Client-confirmed grouping: Royal Aura and Black Dynasty are for men; Queenéa
+and Her Majesty are for women; Crown Elite is unisex. Keep the product Gender
+metafield and collection tag consistent when changing these assignments.
+
 In the theme editor, the homepage's Signature slideshow, Brand story, Perfume
 carousel and Collection links sections can be edited, reordered, shown or hidden.
 The Editorial campaign image layout preserves the full photo proportions, using
@@ -208,3 +212,57 @@ Desktop and tablet use aligned image cards; phones use compact image/text rows.
 The mobile campaign hero trims excess headroom while preserving both bottles.
 The source artwork and built-in generation prompt set are saved in
 `demo/brand-artwork/collection-prompts-v1.json` and adjacent PNG files.
+
+
+## Active client store
+
+From 16 December 2026, this project targets the client store
+`rz7pdc-r0.myshopify.com`. Collaborator access and a live-theme pull have been
+verified through Shopify CLI. The published theme is `194997551403`, named
+`twin-signature-client-theme`.
+
+The default and development environments in `shopify.theme.toml` target the
+client store; production also selects its published theme. Start future local
+work with `shopify theme dev --environment development`. Theme-editor settings
+have been synced from the client's live store, including the migrated imagery
+and the active giveaway. Preserve current admin settings during later deployments.
+
+The earlier `twin-signature-4u8gmwse.myshopify.com` store is the migration source.
+Imusorganics remains a separate project. Before using the Shopify connector,
+verify its connected store: it last reported Imusorganics, while CLI access to
+the client store is confirmed independently.
+
+The pre-switch local theme, uncommitted patch and current client live-theme
+backup are in `../exports/twin-signature-switch-2026-12-16/`.
+
+
+## Live launch update — 17 December 2026
+
+The live homepage uses the approved five-bottle collection showcase hero and
+Shop Now buttons linking to `/collections/all`. Its image retains its full
+3:2 proportions on phones, tablets and desktops. The showcase spans the full
+viewport: do not reintroduce a fixed maximum width on its slide, which would
+leave blank side strips on larger screens. The live layout was checked from
+320px through 3440px; the results are in `demo/hero-wide-fit-audit.json`.
+
+All five products sell for PKR 2,499 with a PKR 2,999 compare-at price. The
+Signature Collection displays the crossed-out regular price and Launching
+Price label. These variant prices are Shopify product data, separate from the
+original designer fragrance retail reference metafields. The catalog snapshot
+in `demo/client-collection.json` reflects the launch prices and corrected gender
+grouping. Earlier audit files record historical checks.
+
+The giveaway uses client Shopify Forms form `1315393`; its popup, Forms embed
+and confirmation email workflow are active. Email domain authentication is
+complete, and a live submission and inbox receipt were verified. The email is
+sent from `welcome@twin-signature.com`. Flow and Messaging configuration live
+in Shopify admin and are not included in a theme upload.
+
+WhatsApp contact is configurable under Theme settings → WhatsApp contact.
+It is disabled on the live theme while its number is the example
+`+92 321 1234567`. Replace that value with the business number before enabling.
+
+The new client logo and corrected Her Majesty product image are pending.
+The approved hero currently uses the existing product references. The separate
+unpublished theme `195046637867` remains available for design review; the active
+live theme stays `194997551403`.

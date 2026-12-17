@@ -1,5 +1,16 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
+    "client_branding": true,
+    "accent_color": "#765825",
     "sections": {
       "ts-faq": {
         "type": "ts-faq",
@@ -61,7 +72,7 @@
           "about_2": {
             "type": "stat",
             "settings": {
-              "value": "\u221e",
+              "value": "∞",
               "label": "Moments to remember"
             }
           },
@@ -80,16 +91,23 @@
           "about_3"
         ],
         "settings": {}
+      },
+      "ts-cart-drawer": {
+        "type": "ts-cart-drawer",
+        "settings": {}
       }
     },
-    "client_branding": true,
-    "accent_color": "#765825",
+    "content_for_index": [],
+    "newsletter_popup": false,
     "blocks": {
       "13768625480086291342": {
         "type": "shopify://apps/forms/blocks/forms/8744a304-fcb1-4347-b211-bb6b4759a76a",
         "disabled": false,
         "settings": {}
       }
-    }
+    },
+    "whatsapp_enabled": false,
+    "whatsapp_number": "+92 321 1234567",
+    "whatsapp_message": "Hello Twin Signature, I would like help choosing a fragrance."
   }
 }

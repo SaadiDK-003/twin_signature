@@ -1,6 +1,9 @@
+[environments.default]
+store = "rz7pdc-r0.myshopify.com"
+
 [environments.development]
-store = "twin-signature-4u8gmwse.myshopify.com"
+store = "rz7pdc-r0.myshopify.com"
 
 [environments.production]
-store = "twin-signature-4u8gmwse.myshopify.com"
-theme = "163227304038"
+store = "rz7pdc-r0.myshopify.com"
+theme = "194997551403"

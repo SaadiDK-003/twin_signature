@@ -1,0 +1,102 @@
+[
+  {
+    "container": [
+      681.5,
+      681.5
+    ],
+    "element": [
+      681.5,
+      681.5
+    ],
+    "images": 2,
+    "natural": [
+      1203,
+      1203
+    ],
+    "overflow": false,
+    "primary": "/cdn/shop/files/Royal_Aura_Blue_Bottle_and_Box.png?v=1797255089&width=1400",
+    "secondSelected": "true",
+    "source": "/cdn/shop/files/royal-aura-campaign-v1.png?v=1797354843&width=1400",
+    "title": "Royal Aura"
+  },
+  {
+    "container": [
+      681.5,
+      681.5
+    ],
+    "element": [
+      681.5,
+      681.5
+    ],
+    "images": 2,
+    "natural": [
+      1203,
+      1203
+    ],
+    "overflow": false,
+    "primary": "/cdn/shop/files/Black_Dynasty_Perfume_Bottle_and_Box-4.png?v=1797255089&width=1400",
+    "secondSelected": "true",
+    "source": "/cdn/shop/files/black-dynasty-campaign-v1.png?v=1797354859&width=1400",
+    "title": "Black Dynasty"
+  },
+  {
+    "container": [
+      681.5,
+      681.5
+    ],
+    "element": [
+      681.5,
+      681.5
+    ],
+    "images": 2,
+    "natural": [
+      1203,
+      1203
+    ],
+    "overflow": false,
+    "primary": "/cdn/shop/files/Crown_Elite_perfume_bottle_and_box-1.png?v=1797255089&width=1400",
+    "secondSelected": "true",
+    "source": "/cdn/shop/files/crown-elite-campaign-v1.png?v=1797354861&width=1400",
+    "title": "Crown Elite"
+  },
+  {
+    "container": [
+      681.5,
+      681.5
+    ],
+    "element": [
+      681.5,
+      681.5
+    ],
+    "images": 2,
+    "natural": [
+      1203,
+      1203
+    ],
+    "overflow": false,
+    "primary": "/cdn/shop/files/QUEENEA_Perfume_Bottle_and_Box-2.png?v=1797255089&width=1400",
+    "secondSelected": "true",
+    "source": "/cdn/shop/files/queenea-campaign-v1.png?v=1797354874&width=1400",
+    "title": "Queenéa"
+  },
+  {
+    "container": [
+      681.5,
+      681.5
+    ],
+    "element": [
+      681.5,
+      681.5
+    ],
+    "images": 2,
+    "natural": [
+      1203,
+      1203
+    ],
+    "overflow": false,
+    "primary": "/cdn/shop/files/Her_Majesty_Ruby_Perfume_Set-3.png?v=1797255089&width=1400",
+    "secondSelected": "true",
+    "source": "/cdn/shop/files/her-majesty-client-campaign-v1.jpg?v=1797354938&width=1400",
+    "title": "Her Majesty"
+  }
+]

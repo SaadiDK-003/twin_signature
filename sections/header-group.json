@@ -13,10 +13,18 @@
   "sections": {
     "header": {
       "type": "header",
-      "settings": {}
+      "settings": {
+        "announcement": "Order Online · Discover Your Signature Scent",
+        "email": "",
+        "menu": "",
+        "sticky_header": "on-scroll-up",
+        "show_announcement": true,
+        "store_label": "Find a Store",
+        "store_link": ""
+      }
     }
   },
   "order": [
     "header"
-  ],
+  ]
 }

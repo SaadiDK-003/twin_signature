@@ -1,6 +1,13 @@
-<span class="price" data-price>
+{% doc %}
+  Renders the current price and an optional launch label.
+  @param {product} product - Product being priced.
+  @param {variant} [variant] - Selected variant.
+  @param {string} [launch_label] - Label shown when the product is on sale.
+{% enddoc %}
+<span class="price{% if launch_label != blank %} price--launch{% endif %}" data-price>
   {% if product.price_varies and variant == blank %}<span class="price-from">From </span>{% endif %}
   {% assign price_item = variant | default: product %}
-  <span>{{ price_item.price | money }}</span>
+  {% if launch_label != blank and price_item.compare_at_price > price_item.price %}<span class="price__label">{{ launch_label | escape }}</span>{% endif %}
   {% if price_item.compare_at_price > price_item.price %}<s>{{ price_item.compare_at_price | money }}</s>{% endif %}
+  <span class="price__current">{{ price_item.price | money }}</span>
 </span>

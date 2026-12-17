@@ -1,0 +1,72 @@
+{
+  "store": "rz7pdc-r0.myshopify.com",
+  "theme": "194997551403",
+  "cause": "1600px max-width on hero slide created outer strips at larger screen widths",
+  "fix": "full-width slide with max-width none, unchanged 3:2 image aspect",
+  "checks": [
+    {
+      "screen_width": 320,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 390,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 768,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 1024,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 1440,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 1920,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 2560,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    },
+    {
+      "screen_width": 3440,
+      "right_gap_px": 0,
+      "horizontal_overflow": false,
+      "image_fit": "contain",
+      "image_aspect": 1.5,
+      "loaded": true
+    }
+  ]
+}
