@@ -85,7 +85,8 @@
         "show_payment_icons": true,
         "show_sample_payment_icons": true,
         "copyright_text": "All rights reserved.",
-        "show_localization": true
+        "show_localization": true,
+        "logo": "shopify://shop_images/twin-signature.png"
       }
     }
   },

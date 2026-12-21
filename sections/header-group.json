@@ -20,7 +20,8 @@
         "sticky_header": "on-scroll-up",
         "show_announcement": true,
         "store_label": "Find a Store",
-        "store_link": ""
+        "store_link": "",
+        "logo": "shopify://shop_images/twin-signature.png"
       }
     }
   },

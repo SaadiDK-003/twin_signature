@@ -4,7 +4,8 @@
 {% capture columns %}
 {% if section.settings.show_brand %}    <div class="footer-brand">
       {% if section.settings.logo != blank %}
-        <a class="footer-logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} home">{{ section.settings.logo | image_url: width: 480 | image_tag: widths: '240, 480', sizes: '220px', alt: shop.name, loading: 'lazy' }}</a>
+        {% assign logo_height = section.settings.logo.height | times: 180.0 | divided_by: section.settings.logo.width | round %}
+        <a class="footer-logo{% if settings.client_branding %} footer-logo--client-logo{% endif %}" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} home">{{ section.settings.logo | image_url: width: 480 | image_tag: width: 180, height: logo_height, widths: '180, 360, 480', sizes: '180px', alt: shop.name, loading: 'lazy' }}</a>
       {% elsif settings.client_branding %}
         <a class="footer-logo footer-logo--client-logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} home"><img src="{{ 'twin-signature-logo-transparent-v2.png' | asset_img_url: '440x' }}" srcset="{{ 'twin-signature-logo-transparent-v2.png' | asset_img_url: '220x' }} 220w, {{ 'twin-signature-logo-transparent-v2.png' | asset_img_url: '440x' }} 440w" sizes="180px" width="1518" height="1036" alt="{{ shop.name | escape }}" loading="lazy"></a>
       {% else %}

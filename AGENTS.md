@@ -26,5 +26,11 @@ Migration backups are outside this Git repository at
 
 Hero layout checks are recorded in `demo/hero-wide-fit-audit.json`. Keep the
 showcase slide full width so wide monitors do not show an empty side strip.
-WhatsApp is disabled on live until the example number is replaced. The updated client logo is live as a transparent asset in the header and footer.
+WhatsApp is disabled on live until the example number is replaced. The updated transparent client logo is selected from Shopify Files in both header
+and footer image-picker settings (`shopify://shop_images/twin-signature.png`).
+Use the theme editor Header > Logo and Footer > Footer logo controls to replace it.
+The theme asset remains as the fallback when no image is selected.
 The corrected Her Majesty image is still pending client files.
+
+Black Dynasty launch pricing is intentionally Rs.2,999; the other four perfumes
+are Rs.2,499. The client confirmed the higher Black Dynasty price.
