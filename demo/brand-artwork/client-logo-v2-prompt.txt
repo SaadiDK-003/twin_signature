@@ -1,0 +1,1 @@
+Built-in image_gen, background-extraction. Source: client-supplied twin-signature-.png. Remove black background including enclosed spaces. Preserve exact logo lettering, ornamentation, proportions and gold color. Transparent PNG with clean anti-aliased edges; no added texture, speckles, shadows, gradients or redesign. Final asset: assets/twin-signature-logo-transparent-v2.png.

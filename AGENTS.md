@@ -24,5 +24,5 @@ Migration backups are outside this Git repository at
 
 Hero layout checks are recorded in `demo/hero-wide-fit-audit.json`. Keep the
 showcase slide full width so wide monitors do not show an empty side strip.
-WhatsApp is disabled on live until the example number is replaced. The new
-logo and corrected Her Majesty image are still pending client files.
+WhatsApp is disabled on live until the example number is replaced. The updated client logo is live as a transparent asset in the header and footer.
+The corrected Her Majesty image is still pending client files.
