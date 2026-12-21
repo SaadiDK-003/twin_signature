@@ -1,92 +1,152 @@
-[
-  {
-    "collectionCtaSpread": 0,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4553,
-    "priceBaselineSpread": 0,
-    "width": 1920
+{
+  "store": "rz7pdc-r0.myshopify.com",
+  "url": "https://twin-signature.com/",
+  "theme_id": "194997551403",
+  "date": "2026-12-21",
+  "source_commit": "2a389f24379a42a8cca2d75892911078dd884a8b",
+  "method": "Live browser viewport checks and DOM geometry measurements; full-page visual reviews at 1440, 768, 390 and 320 CSS pixels.",
+  "sections_reviewed": [
+    "Header and transparent logo",
+    "Five-bottle hero and Shop now CTA",
+    "Brand introduction",
+    "Signature Collection product carousel",
+    "For Her, For Him and For Everyone image cards",
+    "Brand story",
+    "Signature ritual",
+    "FAQ",
+    "Footer and transparent logo"
+  ],
+  "checks": [
+    {
+      "viewport_width": 320,
+      "content_width_excluding_scrollbar": 305,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 360,
+      "content_width_excluding_scrollbar": 345,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 375,
+      "content_width_excluding_scrollbar": 360,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 390,
+      "content_width_excluding_scrollbar": 375,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 430,
+      "content_width_excluding_scrollbar": 415,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 600,
+      "content_width_excluding_scrollbar": 585,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 768,
+      "content_width_excluding_scrollbar": 753,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 820,
+      "content_width_excluding_scrollbar": 805,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 1024,
+      "content_width_excluding_scrollbar": 1009,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 1100,
+      "content_width_excluding_scrollbar": 1085,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 1440,
+      "content_width_excluding_scrollbar": 1425,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    },
+    {
+      "viewport_width": 1920,
+      "content_width_excluding_scrollbar": 1905,
+      "horizontal_overflow_px": 0,
+      "header_logo_center_offset_px": 0,
+      "overflowing_headings": [],
+      "hero_full_width": true,
+      "all_section_boundaries_within_viewport": true,
+      "product_price_baseline_spread_px": 0
+    }
+  ],
+  "interaction_checks": {
+    "mobile_menu": "Opened and closed; no horizontal overflow",
+    "mobile_carousel": "Reached Crown Elite, Queenea and Her Majesty; restored to first products",
+    "mobile_faq": "Bottle size answer expanded and collapsed; no horizontal overflow"
   },
-  {
-    "collectionCtaSpread": 0,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4342,
-    "priceBaselineSpread": 0,
-    "width": 1440
-  },
-  {
-    "collectionCtaSpread": 0,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4268,
-    "priceBaselineSpread": 0,
-    "width": 1280
-  },
-  {
-    "collectionCtaSpread": 0,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4111,
-    "priceBaselineSpread": 0,
-    "width": 1024
-  },
-  {
-    "collectionCtaSpread": 0,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4201,
-    "priceBaselineSpread": 0,
-    "width": 834
-  },
-  {
-    "collectionCtaSpread": 0,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4207,
-    "priceBaselineSpread": 0,
-    "width": 768
-  },
-  {
-    "collectionCtaSpread": null,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 4569,
-    "priceBaselineSpread": 0,
-    "width": 600
-  },
-  {
-    "collectionCtaSpread": null,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 5078,
-    "priceBaselineSpread": 0,
-    "width": 430
-  },
-  {
-    "collectionCtaSpread": null,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 5110,
-    "priceBaselineSpread": 0,
-    "width": 390
-  },
-  {
-    "collectionCtaSpread": null,
-    "newsletterFits": true,
-    "outOfBounds": [],
-    "overflow": false,
-    "pageHeight": 5499,
-    "priceBaselineSpread": 0,
-    "width": 320
-  }
-]
+  "result": "Passed. No layout code changes required.",
+  "notes": [
+    "Natural text wrapping at narrow widths is retained.",
+    "Below-fold artwork uses lazy loading and was visually checked after scrolling.",
+    "Browser viewport override and carousel position were restored after checking."
+  ]
+}
