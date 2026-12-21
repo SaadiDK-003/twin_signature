@@ -12,7 +12,9 @@ theme listing and a live-theme download succeeded using that access.
 - `../imusorganics` is a separate project and store.
 - Preserve the client's current theme-editor settings when making future code
   changes. The local theme was synced from the client live theme and updated through
-  17 December 2026. The approved five-bottle hero and active giveaway are live.
+  21 December 2026. A complete file comparison matched all 138 live theme files,
+  including the latest password-page background settings. The approved five-bottle
+  hero, transparent client logo and active giveaway are live.
 - The Shopify connector last reported Imusorganics. Verify its connected domain
   before using it for any client-store operation. CLI access to the client store
   is independently verified; the connector switch was blocked by automatic
