@@ -73,5 +73,13 @@
   "smallest_pdp_her_majesty_css_width": 320,
   "smallest_pdp_accord_overflow": false,
   "browser_viewport_override_reset": true,
-  "unrelated_browser_error": "Shopify custom pixel sandbox createShopifyExtend error on Black Dynasty; no tracking changes made"
+  "unrelated_browser_error": "Shopify custom pixel sandbox createShopifyExtend error on Black Dynasty; no tracking changes made",
+  "search_control_followup": {
+    "input_focus_outline": "none; form-level focus border retained",
+    "clear_control": "explicit accessible theme icon; native cancel hidden",
+    "desktop_clear_by_keyboard": "passed; input empty, results hidden, focus returned to input",
+    "mobile_clear_by_pointer": "passed; input empty, results hidden, focus returned to input",
+    "mobile_css_width": 355,
+    "mobile_horizontal_overflow": false
+  }
 }

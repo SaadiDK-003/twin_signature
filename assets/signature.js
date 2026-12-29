@@ -464,6 +464,10 @@
     });
   }
   let searchController,searchTimer,searchEpoch = 0;
+  function syncSearchClear(input) {
+    const clear = $('[data-search-clear]',input.closest('.predictive-search'));
+    if (clear) clear.hidden = input.value.length === 0;
+  }
   function dismissSearch() {
     clearTimeout(searchTimer); searchController?.abort(); searchEpoch++;
     $$('.predictive-results').forEach(panel=>panel.hidden=true);
@@ -472,6 +476,7 @@
   document.addEventListener('input',event => {
     if (!event.target.matches('[data-predictive-search]')) return;
     const input = event.target, panel = $('.predictive-results',input.closest('.predictive-search')); clearTimeout(searchTimer); searchController?.abort();
+    syncSearchClear(input);
     const epoch = ++searchEpoch;
     if (input.value.trim().length < 2) { panel.hidden = true; input.setAttribute('aria-expanded','false'); return; }
     searchTimer = setTimeout(async ()=> {
@@ -491,7 +496,17 @@
       } catch (error) { if (error.name !== 'AbortError') { panel.hidden = true; input.setAttribute('aria-expanded','false'); } }
     },250);
   });
-  document.addEventListener('click',event => { if (!event.target.closest('.predictive-search')) dismissSearch(); });
+  document.addEventListener('click',event => {
+    const clear = event.target.closest('[data-search-clear]');
+    if (clear) {
+      const input = $('[data-predictive-search]',clear.closest('.predictive-search'));
+      input.value = '';
+      input.dispatchEvent(new Event('input',{bubbles:true}));
+      input.focus();
+      return;
+    }
+    if (!event.target.closest('.predictive-search')) dismissSearch();
+  });
   document.addEventListener('focusout',event => { if (event.target.closest('.predictive-search') && !event.target.closest('.predictive-search').contains(event.relatedTarget)) dismissSearch(); });
   document.addEventListener('keydown',event => {
     const search = event.target.closest('.predictive-search'); if (!search) return;
@@ -508,6 +523,7 @@
   });
   function init(context = document) {
     initNavigation(context); initTabs(context); initSlides(context); initProductGalleries(context); syncWishlist(); loadWishlist();
+    $$('[data-predictive-search]',context).forEach(syncSearchClear);
     $$('dialog',context).forEach(bindDialog);
     $$('[data-lookbook-track]',context).forEach(track => {
       if (track.dataset.bound) return; track.dataset.bound = 'true';
