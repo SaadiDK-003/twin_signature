@@ -115,6 +115,22 @@
     "vertical_padding_each_side": 6,
     "full_logo_and_plaque_preserved": true,
     "overflow": false,
-    "controls_overlap": false
+    "controls_overlap": false,
+    "measured_for_file": "twin-signature-am-collection-logo-v1.png"
+  },
+  "latest_user_logo_sync": {
+    "file": "shopify://shop_images/Twin-Signature-Logo_1.png",
+    "locations": [
+      "header",
+      "footer"
+    ],
+    "desktop_css_width": 1155,
+    "desktop_header_height": 118,
+    "mobile_css_width": 320,
+    "mobile_header_height": 98,
+    "mobile_control_overlap": false,
+    "horizontal_overflow": false,
+    "footer_image_loaded": true,
+    "operation": "pull only; preserve user editor selection"
   }
 }

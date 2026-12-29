@@ -14,14 +14,14 @@
     "header": {
       "type": "header",
       "settings": {
-        "announcement": "Order Online · Discover Your Signature Scent",
-        "email": "",
-        "menu": "",
-        "sticky_header": "on-scroll-up",
         "show_announcement": true,
+        "announcement": "Order Online · Discover Your Signature Scent",
         "store_label": "Find a Store",
         "store_link": "",
-        "logo": "shopify://shop_images/twin-signature-am-collection-logo-v1.png"
+        "email": "",
+        "logo": "shopify://shop_images/Twin-Signature-Logo_1.png",
+        "menu": "",
+        "sticky_header": "on-scroll-up"
       }
     }
   },

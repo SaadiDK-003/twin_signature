@@ -51,7 +51,10 @@ Do not invent a top/heart/base pyramid: the client supplied accords, not a pyram
 The new comparison section reads live product prices and existing inspiration /
 reference-price metafields. See `demo/client-refresh/README.md` for preview and QA.
 
-The draft now selects the client-approved transparent AM Collection plaque logo
-from Shopify Files: `shopify://shop_images/twin-signature-am-collection-logo-v1.png`
-in both header/footer group settings. Its original artwork is saved under
-`demo/client-refresh/artwork/`. Live still uses `twin-signature.png`.
+The user updated the draft logo in the theme editor after the initial logo trial.
+The current source of truth for BOTH header and footer is
+`shopify://shop_images/Twin-Signature-Logo_1.png` from Shopify Files. Preserve this
+selection; do not restore `twin-signature-am-collection-logo-v1.png`. The earlier
+supplied artwork remains in `demo/client-refresh/artwork/` for history. Live still
+uses `twin-signature.png`. The local theme settings were pulled after this user
+update, including Shopify-generated JSON headers and ordering.

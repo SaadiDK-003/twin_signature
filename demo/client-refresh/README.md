@@ -103,3 +103,14 @@ The header was tightened after client review: 6px vertical padding per side.
 Measured header heights are approximately 116px desktop, 110px tablet and 97px
 mobile, reduced from the initial 146px desktop treatment. Full logo artwork and
 the AM Collection plaque remain visible.
+
+## Latest user logo selection
+
+The user replaced the first AM Collection logo in the draft editor. Both header
+and footer now use `shopify://shop_images/Twin-Signature-Logo_1.png`, pulled back
+into the project from Shopify. This is the active logo selection going forward;
+the earlier `twin-signature-am-collection-logo-v1.png` is retained only as history.
+The updated plaque is more prominent. Current measured header heights are about
+118px desktop and 98px at 320px mobile, with no horizontal overflow or overlap
+with the mobile header controls. Footer image loading was confirmed. No theme
+settings were pushed during this synchronization.
