@@ -1,0 +1,77 @@
+{
+  "theme_id": "195557818667",
+  "role": "unpublished",
+  "live_theme_untouched": "194997551403",
+  "baseline_commit": "5b7de08",
+  "tested_css_widths": [
+    1920,
+    1309,
+    931,
+    768,
+    698,
+    390,
+    355,
+    320
+  ],
+  "homepage_horizontal_overflow": false,
+  "desktop_price_baselines_aligned": true,
+  "all_ten_artwork_images_loaded": true,
+  "mobile_menu_and_predictive_search": "passed",
+  "gallery_alternate_image_and_selected_thumbnail": "passed",
+  "scent_profile_mobile": [
+    {
+      "handle": "royal-aura",
+      "accords": [
+        "Amber",
+        "Woody",
+        "Saffron"
+      ],
+      "horizontal_overflow": false,
+      "accord_overflow": false
+    },
+    {
+      "handle": "black-dynasty",
+      "accords": [
+        "Leather",
+        "Spicy",
+        "Woody"
+      ],
+      "horizontal_overflow": false,
+      "accord_overflow": false
+    },
+    {
+      "handle": "crown-elite",
+      "accords": [
+        "Fruity",
+        "Smoky",
+        "Woody"
+      ],
+      "horizontal_overflow": false,
+      "accord_overflow": false
+    },
+    {
+      "handle": "queenea",
+      "accords": [
+        "Fresh",
+        "Fruity",
+        "Floral"
+      ],
+      "horizontal_overflow": false,
+      "accord_overflow": false
+    },
+    {
+      "handle": "her-majesty",
+      "accords": [
+        "Aromatic",
+        "Floral",
+        "Amber"
+      ],
+      "horizontal_overflow": false,
+      "accord_overflow": false
+    }
+  ],
+  "smallest_pdp_her_majesty_css_width": 320,
+  "smallest_pdp_accord_overflow": false,
+  "browser_viewport_override_reset": true,
+  "unrelated_browser_error": "Shopify custom pixel sandbox createShopifyExtend error on Black Dynasty; no tracking changes made"
+}

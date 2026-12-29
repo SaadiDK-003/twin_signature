@@ -1,0 +1,43 @@
+<section class="am-comparison" aria-labelledby="ComparisonHeading-{{ section.id }}">
+  <div class="container">
+    <header class="am-comparison__heading">
+      <div><p class="eyebrow">{{ section.settings.eyebrow | escape }}</p><h2 id="ComparisonHeading-{{ section.id }}">{{ section.settings.heading | escape }}</h2></div>
+      <p>{{ section.settings.text | escape }}</p>
+    </header>
+    <div class="am-comparison__frame">
+      <table>
+        <caption class="visually-hidden">AM Collection fragrance inspirations, approximate reference prices and current Twin Signature prices</caption>
+        <thead><tr><th scope="col">Our collection <small>Eau de Parfum · 50 mL</small></th><th scope="col">Inspired by <small>Original fragrance</small></th><th scope="col">Original retail price* <small>Approx. PKR</small></th><th scope="col">Our price <small>Launching price · 50 mL</small></th></tr></thead>
+        <tbody>
+          {% for block in section.blocks %}
+            {% assign perfume = block.settings.product %}
+            {% if perfume != blank %}
+              {% assign inspiration = perfume.metafields.custom.inspired_by.value %}
+              {% assign reference = perfume.metafields.custom.original_retail_price.value %}
+              <tr {{ block.shopify_attributes }}>
+                <th scope="row"><a href="{{ perfume.url }}">{{ perfume.title | escape }} <span aria-hidden="true">↗</span></a><small>50 mL Eau de Parfum</small></th>
+                <td data-label="Inspired by">{{ inspiration | escape }}</td>
+                <td class="am-comparison__reference" data-label="Original retail price*">{% if reference != blank %}{{ reference | times: 100 | money_without_trailing_zeros }}{% else %}—{% endif %}</td>
+                <td class="am-comparison__price" data-label="Launching price · 50 mL">{{ perfume.price | money_without_trailing_zeros }}<a href="{{ perfume.url }}" aria-label="Shop {{ perfume.title | escape }}">Shop fragrance <span aria-hidden="true">→</span></a></td>
+              </tr>
+            {% endif %}
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="am-comparison__disclaimer">{{ section.settings.disclaimer | escape }}</p>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "AM Collection comparison",
+  "settings": [
+    {"type":"text","id":"eyebrow","label":"Eyebrow","default":"THE AM COLLECTION"},
+    {"type":"text","id":"heading","label":"Heading","default":"Iconic inspirations. Your signature."},
+    {"type":"textarea","id":"text","label":"Introduction","default":"Find the inspiration you love, at a price made for everyday wear."},
+    {"type":"textarea","id":"disclaimer","label":"Reference price note","default":"*Original fragrance retail references are approximate figures supplied by the brand and may vary by retailer and bottle size. Twin Signature prices are for our 50 mL fragrances. Twin Signature is independent of the original fragrance brands."}
+  ],
+  "blocks": [{"type":"fragrance","name":"Fragrance","limit":5,"settings":[{"type":"product","id":"product","label":"Perfume"}]}],
+  "presets": [{"name":"AM Collection comparison"}]
+}
+{% endschema %}

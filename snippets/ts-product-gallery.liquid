@@ -1,15 +1,21 @@
+{% capture am_primary %}{% render 'ts-am-artwork', product: product, url_only: true %}{% endcapture %}
+{% capture am_hover %}{% render 'ts-am-artwork', product: product, kind: 'hover', url_only: true %}{% endcapture %}
 <div class="product-gallery">
   <button class="product-gallery__zoom" type="button" data-image-zoom aria-label="Zoom product image">
-    {% render 'ts-media', image: current_image, alt: product.title, width: 1400, loading: 'eager', class: 'product-gallery__main', sizes: '(min-width: 750px) 50vw, 100vw' %}
+    {% if am_primary != blank %}{% render 'ts-am-artwork', product: product, loading: 'eager', class: 'product-gallery__main', sizes: '(min-width: 750px) 50vw, 100vw' %}{% else %}{% render 'ts-media', image: current_image, alt: product.title, width: 1400, loading: 'eager', class: 'product-gallery__main', sizes: '(min-width: 750px) 50vw, 100vw' %}{% endif %}
   </button>
-  {% if product.images.size > 1 %}
+  {% if product.images.size > 1 or am_primary != blank %}
     <div class="product-gallery__navigation" data-gallery-navigation role="group" aria-label="Product image thumbnails">
       <button type="button" class="product-gallery__step product-gallery__step--previous" data-gallery-step="-1" aria-label="Previous thumbnails" disabled>
         {% render 'ts-icon', name: 'chevron' %}
       </button>
       <div class="product-gallery__thumbs" data-gallery-track>
+        {% if am_primary != blank %}
+          <button type="button" data-gallery-image="{{ am_primary | strip }}" data-image-id="am-primary" aria-label="View {{ product.title | escape }} with scent accords" aria-pressed="true">{% render 'ts-am-artwork', product: product, sizes: '110px' %}</button>
+          <button type="button" data-gallery-image="{{ am_hover | strip }}" data-image-id="am-hover" aria-label="View {{ product.title | escape }} bottle and box" aria-pressed="false">{% render 'ts-am-artwork', product: product, kind: 'hover', sizes: '110px' %}</button>
+        {% endif %}
         {% for image in product.images %}
-          <button type="button"{% if image.aspect_ratio < 0.9 %} class="is-portrait"{% endif %} data-gallery-image="{{ image | image_url: width: 1400 }}" data-image-id="{{ image.id }}" aria-label="View image {{ forloop.index }} of {{ product.title | escape }}" aria-pressed="{% if image.id == current_image.id %}true{% else %}false{% endif %}">
+          <button type="button"{% if image.aspect_ratio < 0.9 %} class="is-portrait"{% endif %} data-gallery-image="{{ image | image_url: width: 1400 }}" data-image-id="{{ image.id }}" aria-label="View image {{ forloop.index }} of {{ product.title | escape }}" aria-pressed="{% if am_primary == blank and image.id == current_image.id %}true{% else %}false{% endif %}">
             {{ image | image_url: width: 260 | image_tag: widths: '100, 160, 200, 260', sizes: '(min-width: 900px) 110px, (min-width: 750px) 90px, 30vw', loading: 'lazy', alt: product.title }}
           </button>
         {% endfor %}

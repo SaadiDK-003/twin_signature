@@ -1,0 +1,77 @@
+{
+  "method": "built-in image_gen",
+  "primary": [
+    {
+      "handle": "royal-aura",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-c6e3eea6-78aa-4e72-b04b-7d573e272922.png",
+      "prompt": "Edit target: the supplied Twin Signature product photo. Create ONE square 1024x1024 premium ecommerce catalog photograph. Remove the packaging box from this PRIMARY version; keep only the exact supplied bottle. Preserve its silhouette, cap design, glass color, original brand mark and every label word exactly, no redesign or added words. Full bottle upright centered, occupies about 65% image height, base at 85% height with generous top and side margins. Consistent seamless warm ivory #f7f2e9 studio background and pale limestone surface, subtle grounded shadow, soft natural side light, refined luxury perfume editorial photography. Place only small restrained props around the lower base, never obscuring label. These are visual mood cues for the client-provided scent accords, not an ingredient list. No text outside original bottle, no border, no collage. Product: Royal Aura. Props: a few saffron threads, a small warm amber resin stone, and a sculptural pale wood piece.",
+      "workspace_png": "demo/client-refresh/artwork/royal-aura-primary-v1.png",
+      "theme_asset": "assets/am-royal-aura-primary-v1.webp"
+    },
+    {
+      "handle": "black-dynasty",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-584b9598-bf54-4008-9ed4-d62e02d227de.png",
+      "prompt": "Edit target: the supplied Twin Signature product photo. Create ONE square 1024x1024 premium ecommerce catalog photograph. Remove the packaging box from this PRIMARY version; keep only the exact supplied bottle. Preserve its silhouette, cap design, glass color, original brand mark and every label word exactly, no redesign or added words. Full bottle upright centered, occupies about 65% image height, base at 85% height with generous top and side margins. Consistent seamless warm ivory #f7f2e9 studio background and pale limestone surface, subtle grounded shadow, soft natural side light, refined luxury perfume editorial photography. Place only small restrained props around the lower base, never obscuring label. These are visual mood cues for the client-provided scent accords, not an ingredient list. No text outside original bottle, no border, no collage. Product: Black Dynasty. Props: a folded piece of dark leather, a few abstract dry spice pods, and a sculptural pale wood piece.",
+      "workspace_png": "demo/client-refresh/artwork/black-dynasty-primary-v1.png",
+      "theme_asset": "assets/am-black-dynasty-primary-v1.webp"
+    },
+    {
+      "handle": "crown-elite",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-ec9db144-f2b1-43e4-82cf-789a56162ba1.png",
+      "prompt": "Edit target: the supplied Twin Signature product photo. Create ONE square 1024x1024 premium ecommerce catalog photograph. Remove the packaging box from this PRIMARY version; keep only the exact supplied bottle. Preserve its silhouette, cap design, glass color, original brand mark and every label word exactly, no redesign or added words. Full bottle upright centered, occupies about 65% image height, base at 85% height with generous top and side margins. Consistent seamless warm ivory #f7f2e9 studio background and pale limestone surface, subtle grounded shadow, soft natural side light, refined luxury perfume editorial photography. Place only small restrained props around the lower base, never obscuring label. These are visual mood cues for the client-provided scent accords, not an ingredient list. No text outside original bottle, no border, no collage. Product: Crown Elite. Props: a restrained suggestion of fresh fruit, a wisp of soft smoke, and a sculptural pale wood piece.",
+      "workspace_png": "demo/client-refresh/artwork/crown-elite-primary-v1.png",
+      "theme_asset": "assets/am-crown-elite-primary-v1.webp"
+    },
+    {
+      "handle": "queenea",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-363892c1-3841-44b9-a9ac-18bb3128078a.png",
+      "prompt": "Edit target: the supplied Twin Signature product photo. Create ONE square 1024x1024 premium ecommerce catalog photograph. Remove the packaging box from this PRIMARY version; keep only the exact supplied bottle. Preserve its silhouette, cap design, glass color, original brand mark and every label word exactly, no redesign or added words. Full bottle upright centered, occupies about 65% image height, base at 85% height with generous top and side margins. Consistent seamless warm ivory #f7f2e9 studio background and pale limestone surface, subtle grounded shadow, soft natural side light, refined luxury perfume editorial photography. Place only small restrained props around the lower base, never obscuring label. These are visual mood cues for the client-provided scent accords, not an ingredient list. No text outside original bottle, no border, no collage. Product: Queenéa. Props: a few fresh fruit accents, a delicate pink flower, and a clear dewdrop.",
+      "workspace_png": "demo/client-refresh/artwork/queenea-primary-v1.png",
+      "theme_asset": "assets/am-queenea-primary-v1.webp"
+    },
+    {
+      "handle": "her-majesty",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-7341b456-148a-4d11-ba4b-6d11a52fa50b.png",
+      "prompt": "Edit target: the supplied Twin Signature product photo. Create ONE square 1024x1024 premium ecommerce catalog photograph. Remove the packaging box from this PRIMARY version; keep only the exact supplied bottle. Preserve its silhouette, cap design, glass color, original brand mark and every label word exactly, no redesign or added words. Full bottle upright centered, occupies about 65% image height, base at 85% height with generous top and side margins. Consistent seamless warm ivory #f7f2e9 studio background and pale limestone surface, subtle grounded shadow, soft natural side light, refined luxury perfume editorial photography. Place only small restrained props around the lower base, never obscuring label. These are visual mood cues for the client-provided scent accords, not an ingredient list. No text outside original bottle, no border, no collage. Product: Her Majesty. Props: a delicate white flower, an aromatic green sprig, and a small warm amber resin stone.",
+      "workspace_png": "demo/client-refresh/artwork/her-majesty-primary-v1.png",
+      "theme_asset": "assets/am-her-majesty-primary-v1.webp"
+    }
+  ],
+  "hover": [
+    {
+      "handle": "royal-aura",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-d066f2cd-a9b6-4e28-af75-9e7c7b350ad3.png",
+      "prompt": "Edit target: supplied Twin Signature bottle and black gold packaging photo. Create ONE square premium ecommerce hover photograph, same warm ivory limestone studio family as the catalog photos. Preserve EXACT bottle silhouette, cap, glass color, logo and label words, and the matching ORIGINAL black-and-gold packaging with correct product name and inspiration text. Full bottle front-left, full box standing behind-right, both entirely inside frame with at least 10% margin, packaging top around 16% height, floor at 85%; bottle label unobstructed. Sculptural warm beige stone surface and softly blurred warm cream backdrop, elegant side sunlight and soft realistic shadow. More cinematic than a plain packshot, but consistently warm, no colorful background changes. Props are a small tasteful mood accent at floor level. No added typography, no decorative crown, no new branding, no split image or collage. Product Royal Aura. Mood props: a few saffron threads, a small warm amber resin stone, and a sculptural pale wood piece.",
+      "workspace_png": "demo/client-refresh/artwork/royal-aura-hover-v1.png",
+      "theme_asset": "assets/am-royal-aura-hover-v1.webp"
+    },
+    {
+      "handle": "black-dynasty",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-d2d74722-7755-4796-be25-57cc4c3b749f.png",
+      "prompt": "Edit target: supplied Twin Signature bottle and black gold packaging photo. Create ONE square premium ecommerce hover photograph, same warm ivory limestone studio family as the catalog photos. Preserve EXACT bottle silhouette, cap, glass color, logo and label words, and the matching ORIGINAL black-and-gold packaging with correct product name and inspiration text. Full bottle front-left, full box standing behind-right, both entirely inside frame with at least 10% margin, packaging top around 16% height, floor at 85%; bottle label unobstructed. Sculptural warm beige stone surface and softly blurred warm cream backdrop, elegant side sunlight and soft realistic shadow. More cinematic than a plain packshot, but consistently warm, no colorful background changes. Props are a small tasteful mood accent at floor level. No added typography, no decorative crown, no new branding, no split image or collage. Product Black Dynasty. Mood props: a folded piece of dark leather, a few abstract dry spice pods, and a sculptural pale wood piece.",
+      "workspace_png": "demo/client-refresh/artwork/black-dynasty-hover-v1.png",
+      "theme_asset": "assets/am-black-dynasty-hover-v1.webp"
+    },
+    {
+      "handle": "crown-elite",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-7a2bc3bb-6b78-420f-b57f-fcca5685798b.png",
+      "prompt": "Edit target: supplied Twin Signature bottle and black gold packaging photo. Create ONE square premium ecommerce hover photograph, same warm ivory limestone studio family as the catalog photos. Preserve EXACT bottle silhouette, cap, glass color, logo and label words, and the matching ORIGINAL black-and-gold packaging with correct product name and inspiration text. Full bottle front-left, full box standing behind-right, both entirely inside frame with at least 10% margin, packaging top around 16% height, floor at 85%; bottle label unobstructed. Sculptural warm beige stone surface and softly blurred warm cream backdrop, elegant side sunlight and soft realistic shadow. More cinematic than a plain packshot, but consistently warm, no colorful background changes. Props are a small tasteful mood accent at floor level. No added typography, no decorative crown, no new branding, no split image or collage. Product Crown Elite. Mood props: a restrained suggestion of fresh fruit, a wisp of soft smoke, and a sculptural pale wood piece.",
+      "workspace_png": "demo/client-refresh/artwork/crown-elite-hover-v1.png",
+      "theme_asset": "assets/am-crown-elite-hover-v1.webp"
+    },
+    {
+      "handle": "queenea",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-2eae6f8f-bdfb-4938-a8e9-77aa8102d175.png",
+      "prompt": "Edit target: supplied Twin Signature bottle and black gold packaging photo. Create ONE square premium ecommerce hover photograph, same warm ivory limestone studio family as the catalog photos. Preserve EXACT bottle silhouette, cap, glass color, logo and label words, and the matching ORIGINAL black-and-gold packaging with correct product name and inspiration text. Full bottle front-left, full box standing behind-right, both entirely inside frame with at least 10% margin, packaging top around 16% height, floor at 85%; bottle label unobstructed. Sculptural warm beige stone surface and softly blurred warm cream backdrop, elegant side sunlight and soft realistic shadow. More cinematic than a plain packshot, but consistently warm, no colorful background changes. Props are a small tasteful mood accent at floor level. No added typography, no decorative crown, no new branding, no split image or collage. Product Queenéa. Mood props: a few fresh fruit accents, a delicate pink flower, and a clear dewdrop.",
+      "workspace_png": "demo/client-refresh/artwork/queenea-hover-v1.png",
+      "theme_asset": "assets/am-queenea-hover-v1.webp"
+    },
+    {
+      "handle": "her-majesty",
+      "source": "/home/saad/.codex/generated_images/01a1e958-d84c-72d0-8c8a-ce7f29e8c8fe/exec-e37be97b-ea45-49cd-9d59-24942285c636.png",
+      "prompt": "Edit target: supplied Twin Signature bottle and black gold packaging photo. Create ONE square premium ecommerce hover photograph, same warm ivory limestone studio family as the catalog photos. Preserve EXACT bottle silhouette, cap, glass color, logo and label words, and the matching ORIGINAL black-and-gold packaging with correct product name and inspiration text. Full bottle front-left, full box standing behind-right, both entirely inside frame with at least 10% margin, packaging top around 16% height, floor at 85%; bottle label unobstructed. Sculptural warm beige stone surface and softly blurred warm cream backdrop, elegant side sunlight and soft realistic shadow. More cinematic than a plain packshot, but consistently warm, no colorful background changes. Props are a small tasteful mood accent at floor level. No added typography, no decorative crown, no new branding, no split image or collage. Product Her Majesty. Mood props: a delicate white flower, an aromatic green sprig, and a small warm amber resin stone.",
+      "workspace_png": "demo/client-refresh/artwork/her-majesty-hover-v1.png",
+      "theme_asset": "assets/am-her-majesty-hover-v1.webp"
+    }
+  ]
+}

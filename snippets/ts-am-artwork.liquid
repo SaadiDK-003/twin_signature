@@ -1,0 +1,23 @@
+{% comment %}Theme-local review art; never changes shared catalog media. Image pickers override bundled scenes.{% endcomment %}
+{%- liquid
+  assign known_handles = '|royal-aura|black-dynasty|crown-elite|queenea|her-majesty|'
+  assign handle_marker = product.handle | prepend: '|' | append: '|'
+  assign artwork_kind = kind | default: 'primary'
+  assign setting_key = product.handle | replace: '-', '_' | prepend: 'am_' | append: '_' | append: artwork_kind
+  assign selected_art = settings[setting_key]
+  assign artwork_file = product.handle | prepend: 'am-' | append: '-' | append: artwork_kind | append: '-v1.webp'
+  assign media_loading = loading | default: 'lazy'
+  assign artwork_alt = product.title | append: ' — bottle and scent accords'
+  if artwork_kind == 'hover'
+    assign artwork_alt = product.title | append: ' — bottle and presentation box'
+  endif
+-%}
+{%- if settings.am_refresh_enabled and known_handles contains handle_marker -%}
+  {%- if url_only -%}
+    {%- if selected_art != blank -%}{{ selected_art | image_url: width: 1254 }}{%- else -%}{{ artwork_file | asset_url }}{%- endif -%}
+  {%- elsif selected_art != blank -%}
+    {{- selected_art | image_url: width: 1254 | image_tag: widths: '320, 480, 640, 800, 1000, 1254', sizes: sizes, loading: media_loading, alt: artwork_alt, class: class -}}
+  {%- else -%}
+    <img src="{{ artwork_file | asset_url }}" alt="{{ artwork_alt | escape }}" width="1254" height="1254" loading="{{ media_loading }}" class="{{ class }}">
+  {%- endif -%}
+{%- endif -%}

@@ -34,3 +34,19 @@ The corrected Her Majesty image is still pending client files.
 
 Black Dynasty launch pricing is intentionally Rs.2,999; the other four perfumes
 are Rs.2,499. The client confirmed the higher Black Dynasty price.
+
+## Unpublished AM Collection review, 29 December 2026
+
+The working branch `design/client-refresh-review` contains the requested client
+redesign. Its ONLY deployment target is unpublished theme `195557818667`,
+`Twin Signature - Client Refresh Review` (`--environment client_refresh`).
+Do not deploy this branch to production or publish without the user's instruction.
+Live theme `194997551403` remains unchanged; its matching Git baseline is `5b7de08`.
+A full baseline download is at `../exports/twin-signature-client-refresh-baseline/`.
+
+The draft uses theme-local product artwork so catalog media on live is unaffected.
+Theme settings > AM Collection refresh contains per-product image pickers and
+client-confirmed scent accords. The source is `demo/client-refresh/client-scent-profiles.jpg`.
+Do not invent a top/heart/base pyramid: the client supplied accords, not a pyramid.
+The new comparison section reads live product prices and existing inspiration /
+reference-price metafields. See `demo/client-refresh/README.md` for preview and QA.

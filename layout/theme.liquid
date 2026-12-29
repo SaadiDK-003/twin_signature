@@ -17,6 +17,7 @@
     {{ 'editor-content.css' | asset_url | stylesheet_tag }}
     {{ 'collection-refresh.css' | asset_url | stylesheet_tag }}
     {% if settings.client_branding %}{{ 'client-branding.css' | asset_url | stylesheet_tag }}{% endif %}
+    {% if settings.am_refresh_enabled %}{{ 'am-collection-refresh.css' | asset_url | stylesheet_tag }}{% endif %}
     <style>:root{--plum:{{ settings.accent_color | default: '#5d3754' }};--brand-highlight:{{ settings.brand_gold_color | default: '#dbb66e' }};--brand-header:{{ settings.brand_header_color | default: '#fffdf9' }};--brand-footer:{{ settings.brand_footer_color | default: '#000000' }};--page-width:1410px;--page-margin:16px}</style>
     <script src="{{ 'signature.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'giveaway.js' | asset_url }}" defer="defer"></script>
@@ -27,7 +28,7 @@
     {{ content_for_header }}
   </head>
 
-  <body class="template-{{ template.name }}{% if settings.client_branding %} client-branding{% endif %}">
+  <body class="template-{{ template.name }}{% if settings.client_branding %} client-branding{% endif %}{% if settings.am_refresh_enabled %} am-refresh{% endif %}">
     <a class="skip-link" href="#MainContent">Skip to content</a>
     {% sections 'header-group' %}
 

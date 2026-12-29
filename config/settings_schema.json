@@ -287,5 +287,127 @@
         "default": "Hello Twin Signature, I would like help choosing a fragrance."
       }
     ]
+  },
+  {
+    "name": "AM Collection refresh",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "am_refresh_enabled",
+        "label": "Enable AM Collection styling",
+        "default": false,
+        "info": "Black header, ivory canvas, scent profiles and coordinated product scenes."
+      },
+      {
+        "type": "header",
+        "content": "Royal Aura"
+      },
+      {
+        "type": "image_picker",
+        "id": "am_royal_aura_primary",
+        "label": "Bottle and accords image",
+        "info": "Leave empty to use the bundled review artwork."
+      },
+      {
+        "type": "image_picker",
+        "id": "am_royal_aura_hover",
+        "label": "Bottle and box image",
+        "info": "Appears on hover and in the product gallery."
+      },
+      {
+        "type": "text",
+        "id": "am_royal_aura_accords",
+        "label": "Scent accords, separated by commas",
+        "default": "Amber,Woody,Saffron"
+      },
+      {
+        "type": "header",
+        "content": "Black Dynasty"
+      },
+      {
+        "type": "image_picker",
+        "id": "am_black_dynasty_primary",
+        "label": "Bottle and accords image",
+        "info": "Leave empty to use the bundled review artwork."
+      },
+      {
+        "type": "image_picker",
+        "id": "am_black_dynasty_hover",
+        "label": "Bottle and box image",
+        "info": "Appears on hover and in the product gallery."
+      },
+      {
+        "type": "text",
+        "id": "am_black_dynasty_accords",
+        "label": "Scent accords, separated by commas",
+        "default": "Leather,Spicy,Woody"
+      },
+      {
+        "type": "header",
+        "content": "Crown Elite"
+      },
+      {
+        "type": "image_picker",
+        "id": "am_crown_elite_primary",
+        "label": "Bottle and accords image",
+        "info": "Leave empty to use the bundled review artwork."
+      },
+      {
+        "type": "image_picker",
+        "id": "am_crown_elite_hover",
+        "label": "Bottle and box image",
+        "info": "Appears on hover and in the product gallery."
+      },
+      {
+        "type": "text",
+        "id": "am_crown_elite_accords",
+        "label": "Scent accords, separated by commas",
+        "default": "Fruity,Smoky,Woody"
+      },
+      {
+        "type": "header",
+        "content": "Queenéa"
+      },
+      {
+        "type": "image_picker",
+        "id": "am_queenea_primary",
+        "label": "Bottle and accords image",
+        "info": "Leave empty to use the bundled review artwork."
+      },
+      {
+        "type": "image_picker",
+        "id": "am_queenea_hover",
+        "label": "Bottle and box image",
+        "info": "Appears on hover and in the product gallery."
+      },
+      {
+        "type": "text",
+        "id": "am_queenea_accords",
+        "label": "Scent accords, separated by commas",
+        "default": "Fresh,Fruity,Floral"
+      },
+      {
+        "type": "header",
+        "content": "Her Majesty"
+      },
+      {
+        "type": "image_picker",
+        "id": "am_her_majesty_primary",
+        "label": "Bottle and accords image",
+        "info": "Leave empty to use the bundled review artwork."
+      },
+      {
+        "type": "image_picker",
+        "id": "am_her_majesty_hover",
+        "label": "Bottle and box image",
+        "info": "Appears on hover and in the product gallery."
+      },
+      {
+        "type": "text",
+        "id": "am_her_majesty_accords",
+        "label": "Scent accords, separated by commas",
+        "default": "Aromatic,Floral,Amber"
+      }
+    ]
   }
 ]

@@ -7,3 +7,7 @@ store = "rz7pdc-r0.myshopify.com"
 [environments.production]
 store = "rz7pdc-r0.myshopify.com"
 theme = "194997551403"
+
+[environments.client_refresh]
+store = "rz7pdc-r0.myshopify.com"
+theme = "195557818667"
