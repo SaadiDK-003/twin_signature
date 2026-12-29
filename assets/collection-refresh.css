@@ -304,21 +304,6 @@
 .collection-link__image { display: block; position: relative; width: 100%; aspect-ratio: 4/5; overflow: hidden; background: #eee5d8; }
 .collection-link__image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .6s ease; }
 .collection-link:hover .collection-link__image img { transform: scale(1.025); }
-.collection-link__product-image {
-  position: absolute;
-  inset: auto 4% 4% auto;
-  width: 36%;
-  padding: 2px;
-  border: 1px solid #d5bf9a;
-  background: #f6f0e7;
-  box-shadow: 0 4px 20px rgb(28 20 13 / 24%);
-}
-.collection-link .collection-link__product-image img {
-  position: static;
-  height: auto;
-  object-fit: contain;
-  transform: none;
-}
 .collection-link--image .collection-link__body { padding-top: 24px; border-top: 0; }
 .collection-link--image .collection-link__number { display: none; }
 .collection-link--image h3 { margin: 0 0 10px; }
@@ -333,17 +318,11 @@
 @media (max-width: 599px) {
   .collection-discovery__grid { gap: 26px; }
   .collection-link:not(.collection-link--image) .collection-link__body { display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 0 14px; padding-top: 22px; }
-  .collection-link--image { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 20px; align-items: stretch; }
-  .collection-link--image .collection-link__image { aspect-ratio: auto; min-height: 190px; }
-  .collection-link--image .collection-link__image img { position: absolute; inset: 0; }
-  .collection-link--image .collection-link__body { padding: 8px 0; justify-content: center; }
+  .collection-link--image .collection-link__body { padding-top: 18px; }
   .collection-link--image h3 { font-size: clamp(23px,6.6vw,28px); margin-bottom: 10px; }
   .collection-link--image p { font-size: 12px; margin-bottom: 14px; }
   .collection-link--image .collection-link__cta { gap: 8px; margin-top: 10px; font-size: 10px; line-height: 1.6; }
   .collection-link--image .collection-link__cta>span { font-size: 20px; }
-  .collection-link--editorial { display: flex; gap: 0; }
-  .collection-link--editorial .collection-link__image { aspect-ratio: 4/5; }
-  .collection-link--editorial .collection-link__body { padding-top: 18px; }
   /* Anchor the mobile photograph at its base, trimming excess headroom. */
   .hero--editorial .hero__mobile { position: relative; height: calc(100vw + 180px); aspect-ratio: auto; overflow: hidden; }
   .hero--editorial .hero__mobile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
