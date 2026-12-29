@@ -1,7 +1,21 @@
 {% capture cards %}{% for block in section.blocks %}{% assign group = block.settings.collection %}
   {% assign card_title = block.settings.title | default: group.title %}
-  {% if card_title != blank %}<a class="collection-link{% if block.settings.image != blank %} collection-link--image{% endif %}" href="{{ group.url | default: block.settings.link | default: routes.all_products_collection_url }}" {{ block.shopify_attributes }}>
-    {% if block.settings.image != blank %}<span class="collection-link__image">{% render 'ts-media', image: block.settings.image, alt: block.settings.image.alt, width: 1000, height: 1250, sizes: '(min-width: 1500px) 440px, (min-width: 600px) 30vw, 42vw' %}</span>{% endif %}
+  {% assign product_image = block.settings.product_image %}
+  {% if card_title != blank %}<a class="collection-link{% if block.settings.image != blank %} collection-link--image{% if product_image != blank %} collection-link--editorial{% endif %}{% endif %}" href="{{ group.url | default: block.settings.link | default: routes.all_products_collection_url }}" {{ block.shopify_attributes }}>
+    {% if block.settings.image != blank %}
+      {% assign portrait_sizes = '(min-width: 1500px) 440px, (min-width: 600px) 30vw, 42vw' %}
+      {% if product_image != blank %}
+        {% assign portrait_sizes = '(min-width: 1500px) 440px, (min-width: 600px) 31vw, calc(100vw - 40px)' %}
+      {% endif %}
+      <span class="collection-link__image">
+        {% render 'ts-media', image: block.settings.image, width: 1000, height: 1250, sizes: portrait_sizes %}
+        {% if product_image != blank %}
+          <span class="collection-link__product-image">
+            {{ product_image | image_url: width: 480 | image_tag: widths: '120, 180, 240, 320, 480', sizes: '(min-width: 1500px) 160px, (min-width: 600px) 12vw, 35vw', loading: 'lazy' }}
+          </span>
+        {% endif %}
+      </span>
+    {% endif %}
     <div class="collection-link__body">
     <span class="collection-link__number" aria-hidden="true">0{{ forloop.index }}</span>
     <h3>{{ card_title | escape }}</h3>
@@ -30,6 +44,7 @@
     { "type": "url", "id": "link", "label": "Fallback link" },
     { "type": "header", "content": "Campaign image" },
     { "type": "image_picker", "id": "image", "label": "Image", "info": "Portrait 4:5 artwork works best. Leave empty for a text-only card. This image is independent of the products and collection cover." },
+    { "type": "image_picker", "id": "product_image", "label": "Product photo", "info": "Optional. Shows the original product photo in the lower corner of the campaign image." },
     { "type": "header", "content": "Collection text" },
     { "type": "text", "id": "title", "label": "Title", "info": "Leave empty to use the collection name." },
     { "type": "textarea", "id": "text", "label": "Description" }
