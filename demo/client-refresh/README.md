@@ -94,7 +94,12 @@ PNG already has alpha transparency and was uploaded without artwork changes as
 draft Header > Logo and Footer > Footer logo image pickers. The source copy is
 `artwork/twin-signature-am-collection-logo-v1.png`.
 
-Header display widths are 160px desktop, 144px tablet and 120px mobile, with
+Header display widths are 140px desktop, 132px tablet and 114px mobile, with
 natural aspect ratio. Footer widths are 210px desktop and 180px mobile. Checks at
 1387px, 768px and 320px found no page overflow; the mobile logo does not overlap
 menu or search/cart controls. The live theme continues to use the earlier logo.
+
+The header was tightened after client review: 6px vertical padding per side.
+Measured header heights are approximately 116px desktop, 110px tablet and 97px
+mobile, reduced from the initial 146px desktop treatment. Full logo artwork and
+the AM Collection plaque remain visible.
