@@ -7,13 +7,10 @@
   <article class="product-card" data-product-handle="{{ product.handle }}">
     <div class="product-card__media">
       <a href="{{ product.url }}" aria-label="{{ product.title | escape }}">
-        {% capture am_art %}{% render 'ts-am-artwork', product: product, url_only: true %}{% endcapture %}
-        {% if am_art != blank %}
-          {% render 'ts-am-artwork', product: product, sizes: '(min-width: 1100px) 20vw, (min-width: 750px) 33vw, 50vw' %}
-          {% render 'ts-am-artwork', product: product, kind: 'hover', class: 'product-card__alternate', sizes: '(min-width: 1100px) 20vw, (min-width: 750px) 33vw, 50vw' %}
-        {% else %}
-          {% render 'ts-media', image: product.featured_image, alt: product.title, width: 800, height: 1000, sizes: '(min-width: 990px) 25vw, 50vw' %}
-          {% if product.images[1] != blank %}{% render 'ts-media', image: product.images[1], alt: product.title, width: 800, height: 1000, class: 'product-card__alternate', sizes: '(min-width: 990px) 25vw, 50vw' %}{% endif %}
+        {% assign card_image_sizes = '(min-width: 1100px) 20vw, (min-width: 750px) 33vw, 50vw' %}
+        {% render 'ts-media', image: product.featured_image, width: 800, sizes: card_image_sizes %}
+        {% if product.images[1] != blank %}
+          {% render 'ts-media', image: product.images[1], width: 800, class: 'product-card__alternate', sizes: card_image_sizes %}
         {% endif %}
       </a>
       {% if product.available == false %}<span class="badge badge--sold-out">Sold out</span>{% elsif product.compare_at_price > product.price %}

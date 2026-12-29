@@ -93,7 +93,7 @@
         "heading": "Your scent. Your signature.",
         "text": "Five distinct expressions, inspired by iconic fragrances. Discover the one that feels like you.",
         "button_label": "",
-        "link": ""
+        "link": "#!"
       }
     },
     "popular": {
@@ -168,7 +168,8 @@
         "heading": "More than fragrance.\nA personal signature.",
         "text": "We believe perfume is more than a finishing touch. It’s a personal expression of who you are — and the impression you leave behind.",
         "button_label": "Our story",
-        "link": "/pages/about-us"
+        "link": "/pages/about-us",
+        "image": "shopify://shop_images/twin-signature-brand-amber-crystal.webp"
       }
     },
     "ritual": {

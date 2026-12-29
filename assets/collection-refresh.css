@@ -7,7 +7,7 @@
 .fragrance-inspiration { margin: 0 0 9px; color: #706455; font-size: 15px; line-height: 1.65; }
 .fragrance-inspiration span { color: #332d24; }
 .fragrance-inspiration--compact { font-size: 12px; margin-bottom: 5px; }
-.fragrance-format { color: #756d63; font-size: 12px; letter-spacing: .025em; margin: 0 0 14px; line-height: 1.6; }
+.fragrance-format { color: #756d63; font-size: 12px; letter-spacing: .025em; margin: 0 0 5px; line-height: 1.6; }
 .product-card__info { padding: 18px 0 10px; }
 .product-card h3 { font-family: var(--serif); font-size: 21px; margin-bottom: 7px; }
 .product-card .price { margin-top: 9px; }
@@ -217,7 +217,7 @@
 .popular-section .fragrance-inspiration { flex: 1; }
 .popular-section .product-card .price { margin-top: 8px; }
 .popular-section .price--launch { justify-content: center; column-gap: 9px; row-gap: 4px; }
-.popular-section .price--launch .price__label { flex-basis: 100%; color: #765a2a; font: 600 10px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+.popular-section .price--launch .price__label { flex-basis: 100%; color: #765a2a; font: 600 10px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase; text-align: center}
 .popular-section .price--launch .price__current { font-size: 21px; font-weight: 700; color: #5d431e; }
 .popular-section .price--launch s { font-size: 13px; font-weight: 400; color: #736d65; }
 .collection-carousel__footer { position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px; margin-top: 38px; min-height: 48px; }

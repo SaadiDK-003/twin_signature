@@ -40,16 +40,18 @@ are Rs.2,499. The client confirmed the higher Black Dynasty price.
 
 ## AM Collection theme, published 29 December 2026
 
-The working branch `design/client-refresh-review` contains the published client
-redesign. Both `production` and `client_refresh` now point to live theme
-`195557818667`. Use a separate unpublished theme for future draft work.
+`production` points to live theme `195557818667`. `client_refresh` points to
+unpublished theme `195569942827`, `Twin Signature - Brand Story Review`.
+The new Brand Story section and image selection are in the review theme.
 The previous design's Git baseline is `5b7de08`.
 
-The theme uses theme-local product artwork and the catalog images for its galleries.
+Product cards and galleries read the images from Shopify Products → Media. The
+first two images provide the card cover and hover image. For products with one
+variant, the gallery starts with the first visible product image.
 Royal Aura's former gray photo remains attached to the product and is omitted by
 the AM Collection gallery.
-Theme settings > AM Collection refresh contains per-product image pickers and
-client-confirmed scent accords. The source is `demo/client-refresh/client-scent-profiles.jpg`.
+Theme settings > AM Collection refresh contains client-confirmed scent accords.
+The source is `demo/client-refresh/client-scent-profiles.jpg`.
 Do not invent a top/heart/base pyramid: the client supplied accords, not a pyramid.
 The new comparison section reads live product prices and existing inspiration /
 reference-price metafields. See `demo/client-refresh/README.md` for preview and QA.
