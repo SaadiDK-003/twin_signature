@@ -12,13 +12,43 @@
 .product-card h3 { font-family: var(--serif); font-size: 21px; margin-bottom: 7px; }
 .product-card .price { margin-top: 9px; }
 .product-detail__info h1 { margin-bottom: 12px; }
-.product-detail__info>.fragrance-format { margin-bottom: 22px; }
-.original-reference { margin: 22px 0; padding: 18px 20px; background: #faf7f1; border-left: 2px solid #c6a15b; }
-.original-reference p { margin: 0; }
-.original-reference .original-reference__label { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #746242; margin-bottom: 7px; }
-.original-reference p:nth-child(2) { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; font-size: 13px; line-height: 1.6; }
-.original-reference strong { font-weight: 500; }
-.original-reference small { display: block; margin-top: 9px; color: #807568; font-size: 11px; line-height: 1.6; }
+.product-fragrance {
+  margin: 16px 0 20px;
+  padding: 14px clamp(14px, 2vw, 22px);
+  border: 1px solid #ded2be;
+  border-inline-start: 3px solid #a47d3e;
+  border-radius: 5px;
+  background: #f2eadc;
+}
+.product-fragrance .fragrance-inspiration { display: grid; gap: 4px; margin: 0; }
+.product-fragrance .fragrance-inspiration__label {
+  color: #665432;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.product-fragrance .fragrance-inspiration__name {
+  color: #292114;
+  font: 400 clamp(21px, 2.3vw, 28px)/1.25 var(--serif);
+  overflow-wrap: anywhere;
+}
+.product-fragrance .fragrance-format { margin: 5px 0 0; }
+.original-reference:not(:first-child) { border-top: 1px solid #ded2be; margin-top: 10px; padding-top: 9px; }
+.original-reference__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0;
+  color: #51463b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.original-reference__name { display: block; font-weight: 600; }
+.original-reference strong { color: #5e4825; font-weight: 600; font-variant-numeric: tabular-nums; }
+.original-reference small { display: block; margin-top: 3px; color: #665b4c; font-size: 11px; line-height: 1.5; }
 .hero--split { background: #eee6dc; }
 .hero--split .hero__slides { aspect-ratio: auto; min-height: 0; height: clamp(500px,45vw,690px); }
 .hero--split .hero__slide { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0,1fr); max-width: 1510px; margin: auto; }

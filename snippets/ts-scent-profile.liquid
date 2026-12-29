@@ -4,16 +4,12 @@
   assign accords = profile | split: ','
 %}
 {% if settings.am_refresh_enabled and profile != blank %}
-  {% if compact %}
-    <p class="scent-caption">{{ profile | replace: ',', ' · ' | escape }}</p>
-  {% else %}
-    <section class="scent-profile" aria-label="{{ product.title | escape }} scent profile">
-      <p class="scent-profile__eyebrow">THE SCENT SIGNATURE</p>
-      <h2>What does it smell like?</h2>
-      <ul class="scent-profile__accords" role="list">
-        {% for accord in accords %}<li><span aria-hidden="true">0{{ forloop.index }}</span><strong>{{ accord | strip | escape }}</strong></li>{% endfor %}
-      </ul>
-      <p class="scent-profile__note">{{ product.title | escape }}’s defining scent accords.</p>
-    </section>
-  {% endif %}
+  <section class="scent-profile" aria-label="{{ product.title | escape }} scent profile">
+    <p class="scent-profile__eyebrow">THE SCENT SIGNATURE</p>
+    <h2>What does it smell like?</h2>
+    <ul class="scent-profile__accords" role="list">
+      {% for accord in accords %}<li><span aria-hidden="true">0{{ forloop.index }}</span><strong>{{ accord | strip | escape }}</strong></li>{% endfor %}
+    </ul>
+    <p class="scent-profile__note">{{ product.title | escape }}’s defining scent accords.</p>
+  </section>
 {% endif %}

@@ -29,16 +29,14 @@
 .am-refresh .product-card__media img { object-fit:contain; }
 .am-refresh .product-card:focus-within .product-card__alternate { opacity:1; }
 .am-refresh .product-card__info { text-align:left; }
-.am-refresh .scent-caption { font-size:12px; line-height:1.6; color:var(--am-muted); margin:9px 0 12px; }
 .am-refresh .fragrance-inspiration--compact { line-height:1.65; }
 .am-refresh .fragrance-inspiration--compact .fragrance-inspiration__label { color:var(--am-muted); font-weight:400; }
 .am-refresh .fragrance-inspiration--compact .fragrance-inspiration__name { color:#65502d; font-weight:600; }
-.am-refresh .product-detail__info > .fragrance-inspiration, .am-refresh .quick-view__content .fragrance-inspiration:not(.fragrance-inspiration--compact) { display:flex; flex-direction:column; gap:5px; border-left:3px solid #a47d3e; background:#eee5d6; padding:16px 20px; margin:18px 0 12px; font-size:clamp(20px,2vw,28px); line-height:1.35; }
+.am-refresh .quick-view__content .fragrance-inspiration:not(.fragrance-inspiration--compact) { display:flex; flex-direction:column; gap:5px; border-left:3px solid #a47d3e; background:#eee5d6; padding:16px 20px; margin:18px 0 12px; font-size:clamp(20px,2vw,28px); line-height:1.35; }
 .am-refresh .fragrance-inspiration:not(.fragrance-inspiration--compact) .fragrance-inspiration__label { font-family:Arial,sans-serif; font-size:10px; font-weight:700; letter-spacing:.19em; text-transform:uppercase; color:#665432; }
 .am-refresh .fragrance-inspiration:not(.fragrance-inspiration--compact) .fragrance-inspiration__name { font-family:Georgia,serif; color:#292114; font-weight:400; }
 .am-refresh .product-gallery__zoom { background:#f3e8db; border-radius:3px; }
 .am-refresh .product-gallery__main { object-fit:contain; }
-.am-refresh .original-reference { background:transparent; border-color:var(--am-line); }
 .am-refresh .scent-profile { margin:28px 0; padding:24px 0; border-block:1px solid var(--am-line); }
 .am-refresh .scent-profile__eyebrow { font-size:10px; font-weight:600; letter-spacing:.18em; color:#826436; margin:0 0 8px; }
 .am-refresh .scent-profile h2 { font:400 24px/1.35 Georgia,serif; margin:0 0 18px; }
@@ -88,7 +86,6 @@
   .am-refresh.client-branding .footer-logo--client-logo { width:180px; }
   .am-refresh .product-card__actions { opacity:1; transform:none; }
   .am-refresh .product-card__media .product-card__actions .icon-button { width:34px; height:34px; min-height:34px; }
-  .am-refresh .scent-caption { font-size:11px; margin-top:8px; }
   .am-comparison__heading { display:block; margin-bottom:24px; }
   .am-comparison__heading > p { max-width:480px; margin-top:15px; font-size:13px; }
 }
