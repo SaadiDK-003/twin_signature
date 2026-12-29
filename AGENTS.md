@@ -4,7 +4,10 @@ The active project is the client's store, `rz7pdc-r0.myshopify.com`.
 The user confirmed full collaborator access on 16 December 2026. Shopify CLI
 theme listing and a live-theme download succeeded using that access.
 
-- Published theme: `194997551403`, named `twin-signature-client-theme`.
+- Published theme: `195557818667`, named `Twin Signature - Client Refresh Review`.
+- Previous published theme: `194997551403`, named `twin-signature-client-theme`.
+  It remains unpublished in the theme library for rollback. Its pre-publication
+  download is in `../exports/twin-signature-live-before-am-publication/`.
 - `shopify.theme.toml` default and development environments target this client
   store. The production environment targets its published theme.
 - The original `twin-signature-4u8gmwse.myshopify.com` store was the development
@@ -27,7 +30,7 @@ Migration backups are outside this Git repository at
 Hero layout checks are recorded in `demo/hero-wide-fit-audit.json`. Keep the
 showcase slide full width so wide monitors do not show an empty side strip.
 WhatsApp is disabled on live until the example number is replaced. The updated transparent client logo is selected from Shopify Files in both header
-and footer image-picker settings (`shopify://shop_images/twin-signature.png`).
+and footer image-picker settings (`shopify://shop_images/Twin-Signature-Logo_1.png`).
 Use the theme editor Header > Logo and Footer > Footer logo controls to replace it.
 The theme asset remains as the fallback when no image is selected.
 The corrected Her Majesty image is still pending client files.
@@ -35,26 +38,25 @@ The corrected Her Majesty image is still pending client files.
 Black Dynasty launch pricing is intentionally Rs.2,999; the other four perfumes
 are Rs.2,499. The client confirmed the higher Black Dynasty price.
 
-## Unpublished AM Collection review, 29 December 2026
+## AM Collection theme, published 29 December 2026
 
-The working branch `design/client-refresh-review` contains the requested client
-redesign. Its ONLY deployment target is unpublished theme `195557818667`,
-`Twin Signature - Client Refresh Review` (`--environment client_refresh`).
-Do not deploy this branch to production or publish without the user's instruction.
-Live theme `194997551403` remains unchanged; its matching Git baseline is `5b7de08`.
-A full baseline download is at `../exports/twin-signature-client-refresh-baseline/`.
+The working branch `design/client-refresh-review` contains the published client
+redesign. Both `production` and `client_refresh` now point to live theme
+`195557818667`. Use a separate unpublished theme for future draft work.
+The previous design's Git baseline is `5b7de08`.
 
-The draft uses theme-local product artwork so catalog media on live is unaffected.
+The theme uses theme-local product artwork and the catalog images for its galleries.
+Royal Aura's former gray photo remains attached to the product and is omitted by
+the AM Collection gallery.
 Theme settings > AM Collection refresh contains per-product image pickers and
 client-confirmed scent accords. The source is `demo/client-refresh/client-scent-profiles.jpg`.
 Do not invent a top/heart/base pyramid: the client supplied accords, not a pyramid.
 The new comparison section reads live product prices and existing inspiration /
 reference-price metafields. See `demo/client-refresh/README.md` for preview and QA.
 
-The user updated the draft logo in the theme editor after the initial logo trial.
+The user updated the logo in the theme editor after the initial logo trial.
 The current source of truth for BOTH header and footer is
 `shopify://shop_images/Twin-Signature-Logo_1.png` from Shopify Files. Preserve this
 selection; do not restore `twin-signature-am-collection-logo-v1.png`. The earlier
-supplied artwork remains in `demo/client-refresh/artwork/` for history. Live still
-uses `twin-signature.png`. The local theme settings were pulled after this user
-update, including Shopify-generated JSON headers and ordering.
+supplied artwork remains in `demo/client-refresh/artwork/` for history.
+Storefront password protection was active when this theme was published.

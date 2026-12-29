@@ -1,6 +1,10 @@
 {% capture am_primary %}{% render 'ts-am-artwork', product: product, url_only: true %}{% endcapture %}
 {% capture am_hover %}{% render 'ts-am-artwork', product: product, kind: 'hover', url_only: true %}{% endcapture %}
-<div class="product-gallery">
+{% comment %}Keep Royal Aura's gray studio photo in the catalog while the AM gallery uses the warm bottle-and-box photo.{% endcomment %}
+{% if am_primary != blank and product.handle == 'royal-aura' %}
+  {% assign hidden_gallery_image_id = 57087833014571 %}
+{% endif %}
+<div class="product-gallery"{% if hidden_gallery_image_id != blank %} data-hidden-gallery-image-id="{{ hidden_gallery_image_id }}"{% endif %}>
   <button class="product-gallery__zoom" type="button" data-image-zoom aria-label="Zoom product image">
     {% if am_primary != blank %}{% render 'ts-am-artwork', product: product, loading: 'eager', class: 'product-gallery__main', sizes: '(min-width: 750px) 50vw, 100vw' %}{% else %}{% render 'ts-media', image: current_image, alt: product.title, width: 1400, loading: 'eager', class: 'product-gallery__main', sizes: '(min-width: 750px) 50vw, 100vw' %}{% endif %}
   </button>
@@ -15,6 +19,7 @@
           <button type="button" data-gallery-image="{{ am_hover | strip }}" data-image-id="am-hover" aria-label="View {{ product.title | escape }} bottle and box" aria-pressed="false">{% render 'ts-am-artwork', product: product, kind: 'hover', sizes: '110px' %}</button>
         {% endif %}
         {% for image in product.images %}
+          {% if image.id == hidden_gallery_image_id %}{% continue %}{% endif %}
           <button type="button"{% if image.aspect_ratio < 0.9 %} class="is-portrait"{% endif %} data-gallery-image="{{ image | image_url: width: 1400 }}" data-image-id="{{ image.id }}" aria-label="View image {{ forloop.index }} of {{ product.title | escape }}" aria-pressed="{% if am_primary == blank and image.id == current_image.id %}true{% else %}false{% endif %}">
             {{ image | image_url: width: 260 | image_tag: widths: '100, 160, 200, 260', sizes: '(min-width: 900px) 110px, (min-width: 750px) 90px, 30vw', loading: 'lazy', alt: product.title }}
           </button>

@@ -317,6 +317,8 @@
   function selectProductImage(scope, media) {
     const image = $('.product-gallery__main',scope);
     if (!image || !media?.src) return;
+    const hiddenImageId = image.closest('.product-gallery')?.dataset.hiddenGalleryImageId;
+    if (hiddenImageId && String(media.id) === hiddenImageId) return;
     const thumbs = $$('[data-gallery-image]',scope);
     const thumb = thumbs.find(el => String(el.dataset.imageId) === String(media.id));
     const source = thumb?.dataset.galleryImage || (media.src.startsWith('//') ? `https:${media.src}` : media.src);
