@@ -67,8 +67,8 @@ environment to preview these changes.
 
 ## Validation
 
-Shopify Theme Check: **0 errors**, three pre-existing warnings (unused generic
-image snippet, font preload recommendation, footer CSS scope warning).
+Shopify Theme Check: **0 errors**, two pre-existing warnings (unused generic
+image snippet and font preload recommendation).
 Shopify accepted the upload without issues.
 
 Browser checks covered desktop, tablet and mobile render widths, including
@@ -85,3 +85,16 @@ was reset after testing. Existing cart contents and giveaway were not modified.
 One custom Shopify web-pixel sandbox error (`createShopifyExtend`) was observed
 while browsing Black Dynasty. It was outside theme JavaScript; tracking setup
 was not changed as part of this visual review.
+
+## Approved AM Collection logo
+
+The client supplied the updated logo with its AM Collection plaque. The original
+PNG already has alpha transparency and was uploaded without artwork changes as
+`twin-signature-am-collection-logo-v1.png` in Shopify Files. It is selected in both
+draft Header > Logo and Footer > Footer logo image pickers. The source copy is
+`artwork/twin-signature-am-collection-logo-v1.png`.
+
+Header display widths are 160px desktop, 144px tablet and 120px mobile, with
+natural aspect ratio. Footer widths are 210px desktop and 180px mobile. Checks at
+1387px, 768px and 320px found no page overflow; the mobile logo does not overlap
+menu or search/cart controls. The live theme continues to use the earlier logo.

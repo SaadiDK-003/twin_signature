@@ -50,3 +50,8 @@ client-confirmed scent accords. The source is `demo/client-refresh/client-scent-
 Do not invent a top/heart/base pyramid: the client supplied accords, not a pyramid.
 The new comparison section reads live product prices and existing inspiration /
 reference-price metafields. See `demo/client-refresh/README.md` for preview and QA.
+
+The draft now selects the client-approved transparent AM Collection plaque logo
+from Shopify Files: `shopify://shop_images/twin-signature-am-collection-logo-v1.png`
+in both header/footer group settings. Its original artwork is saved under
+`demo/client-refresh/artwork/`. Live still uses `twin-signature.png`.
