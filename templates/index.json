@@ -89,7 +89,7 @@
       "type": "ts-brand-story",
       "settings": {
         "layout": "centered",
-        "dark_style": false,
+        "dark_style": true,
         "eyebrow": "BEYOND FRAGRANCE",
         "heading": "Your scent. Your signature.",
         "text": "Five distinct expressions, inspired by iconic fragrances. Discover the one that feels like you.",
