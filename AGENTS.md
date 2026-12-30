@@ -4,10 +4,11 @@ The active project is the client's store, `rz7pdc-r0.myshopify.com`.
 The user confirmed full collaborator access on 16 December 2026. Shopify CLI
 theme listing and a live-theme download succeeded using that access.
 
-- Published theme: `195557818667`, named `Twin Signature - Client Refresh Review`.
-- Previous published theme: `194997551403`, named `twin-signature-client-theme`.
+- Published theme: `195569942827`, named `Twin Signature - Brand Story Review`.
+- Previous published theme: `195557818667`, named `Twin Signature - Client Refresh Review`.
   It remains unpublished in the theme library for rollback. Its pre-publication
-  download is in `../exports/twin-signature-live-before-am-publication/`.
+  download is in `../exports/twin-signature-pre-brand-story-live/`.
+  The earlier `twin-signature-client-theme` is also in the library as `194997551403`.
 - `shopify.theme.toml` default and development environments target this client
   store. The production environment targets its published theme.
 - The original `twin-signature-4u8gmwse.myshopify.com` store was the development
@@ -38,11 +39,14 @@ The corrected Her Majesty image is still pending client files.
 Black Dynasty launch pricing is intentionally Rs.2,999; the other four perfumes
 are Rs.2,499. The client confirmed the higher Black Dynasty price.
 
-## AM Collection theme, published 29 December 2026
+## AM Collection and Brand Story
 
-`production` points to live theme `195557818667`. `client_refresh` points to
-unpublished theme `195569942827`, `Twin Signature - Brand Story Review`.
-The new Brand Story section and image selection are in the review theme.
+`production` points to the Brand Story theme published on 30 December 2026.
+Use a new unpublished theme for the next client review. The former
+`client_refresh` environment targeted the draft that is now live.
+In the theme editor, **Header and announcement** and **AM Collection comparison**
+each have a **Color tone** setting with Light and Dark options. The published
+homepage uses a Dark header and a Light comparison section.
 The previous design's Git baseline is `5b7de08`.
 
 Product cards and galleries read the images from Shopify Products → Media. The

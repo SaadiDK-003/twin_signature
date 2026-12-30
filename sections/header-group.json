@@ -21,7 +21,8 @@
         "email": "",
         "logo": "shopify://shop_images/Twin-Signature-Logo_1.png",
         "menu": "",
-        "sticky_header": "on-scroll-up"
+        "sticky_header": "on-scroll-up",
+        "color_tone": "dark"
       }
     }
   },

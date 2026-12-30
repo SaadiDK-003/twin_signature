@@ -1,5 +1,8 @@
 # AM Collection client review
 
+This records the original AM Collection review. See [AGENTS.md](../../AGENTS.md)
+for the current live theme and its appearance settings.
+
 Unpublished theme: **Twin Signature - Client Refresh Review**, ID `195557818667`.
 
 [Open draft preview](https://twin-signature.com/?preview_theme_id=195557818667)
@@ -56,14 +59,8 @@ bundled review images. Header and footer retain their existing Shopify Files log
 pickers. Homepage > **AM Collection comparison** controls its text and five product
 blocks. Inspiration and reference prices use existing product metafields.
 
-For this branch, always use the explicit review environment:
-
-```sh
-shopify theme push --environment client_refresh --nodelete
-```
-
-Publishing requires a separate user instruction. Do not use the production
-environment to preview these changes.
+For future review uploads, specify the ID of the new unpublished theme. Keep
+the previous live theme available for rollback.
 
 ## Validation
 

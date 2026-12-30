@@ -1,4 +1,4 @@
-<section class="am-comparison" aria-labelledby="ComparisonHeading-{{ section.id }}">
+<section class="am-comparison am-comparison--{{ section.settings.color_tone | default: 'dark' }}" aria-labelledby="ComparisonHeading-{{ section.id }}">
   <div class="container">
     <header class="am-comparison__heading">
       <div><p class="eyebrow">{{ section.settings.eyebrow | escape }}</p><h2 id="ComparisonHeading-{{ section.id }}">{{ section.settings.heading | escape }}</h2></div>
@@ -32,6 +32,7 @@
 {
   "name": "AM Collection comparison",
   "settings": [
+    {"type":"select","id":"color_tone","label":"Color tone","default":"dark","options":[{"value":"light","label":"Light"},{"value":"dark","label":"Dark"}]},
     {"type":"text","id":"eyebrow","label":"Eyebrow","default":"THE AM COLLECTION"},
     {"type":"text","id":"heading","label":"Heading","default":"Iconic inspirations. Your signature."},
     {"type":"textarea","id":"text","label":"Introduction","default":"Find the inspiration you love, at a price made for everyday wear."},

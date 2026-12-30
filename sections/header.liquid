@@ -1,7 +1,12 @@
-{% if section.settings.show_announcement %}{% if section.settings.announcement != blank or section.settings.store_label != blank or section.settings.email != blank %}<div class="announcement full-width"><div class="announcement__inner">{% if section.settings.announcement != blank %}<p>{{ section.settings.announcement | escape }}</p>{% endif %}{% if section.settings.store_label != blank or section.settings.email != blank %}<div>{% if section.settings.store_label != blank %}<a href="{{ section.settings.store_link | default: '/pages/contact-us' }}">{% render 'ts-icon', name: 'pin' %} {{ section.settings.store_label | escape }}</a>{% endif %}{% if section.settings.email != blank %}<a href="mailto:{{ section.settings.email | escape }}">{% render 'ts-icon', name: 'mail' %} {{ section.settings.email | escape }}</a>{% endif %}</div>{% endif %}</div></div>{% endif %}{% endif %}
+{% assign header_tone = section.settings.color_tone %}
+{% if header_tone == blank %}
+  {% assign header_tone = 'light' %}
+  {% if settings.am_refresh_enabled %}{% assign header_tone = 'dark' %}{% endif %}
+{% endif %}
+{% if section.settings.show_announcement %}{% if section.settings.announcement != blank or section.settings.store_label != blank or section.settings.email != blank %}<div class="announcement announcement--{{ header_tone }} full-width"><div class="announcement__inner">{% if section.settings.announcement != blank %}<p>{{ section.settings.announcement | escape }}</p>{% endif %}{% if section.settings.store_label != blank or section.settings.email != blank %}<div>{% if section.settings.store_label != blank %}<a href="{{ section.settings.store_link | default: '/pages/contact-us' }}">{% render 'ts-icon', name: 'pin' %} {{ section.settings.store_label | escape }}</a>{% endif %}{% if section.settings.email != blank %}<a href="mailto:{{ section.settings.email | escape }}">{% render 'ts-icon', name: 'mail' %} {{ section.settings.email | escape }}</a>{% endif %}</div>{% endif %}</div></div>{% endif %}{% endif %}
 {% assign sticky_mode = section.settings.sticky_header | default: 'default' %}
 {% if sticky_mode != 'default' %}<ts-sticky-header class="full-width" data-mode="{{ sticky_mode }}">{% endif %}
-<header class="site-header full-width"><div class="site-header__inner">
+<header class="site-header site-header--{{ header_tone }} full-width"><div class="site-header__inner">
 <button type="button" class="icon-button mobile-menu-button" data-open-dialog="MobileMenu" aria-controls="MobileMenu" aria-label="Open menu">{% render 'ts-icon', name: 'menu' %}</button>
 <nav class="desktop-nav" aria-label="Main navigation">{% render 'ts-navigation', menu: section.settings.menu %}</nav>
 <a class="wordmark{% if settings.client_branding %} wordmark--client-logo{% endif %}" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} home">{% if section.settings.logo != blank %}{% if settings.am_refresh_enabled %}{% assign logo_sizes = '(max-width: 749px) 114px, (max-width: 989px) 132px, 140px' %}{% else %}{% assign logo_sizes = '(max-width: 749px) 110px, 140px' %}{% endif %}{% assign logo_height = section.settings.logo.height | times: 140.0 | divided_by: section.settings.logo.width | round %}{{ section.settings.logo | image_url: width: 440 | image_tag: width: 140, height: logo_height, widths: '140, 220, 280, 440', sizes: logo_sizes, alt: shop.name, loading: 'eager', fetchpriority: 'high' }}{% elsif settings.client_branding %}<img src="{{ 'twin-signature-logo-transparent-v2.png' | asset_img_url: '440x' }}" srcset="{{ 'twin-signature-logo-transparent-v2.png' | asset_img_url: '220x' }} 220w, {{ 'twin-signature-logo-transparent-v2.png' | asset_img_url: '440x' }} 440w" sizes="(max-width: 749px) 110px, 140px" width="1518" height="1036" alt="{{ shop.name | escape }}" loading="eager" fetchpriority="high">{% else %}{% render 'ts-icon', name: 'bottle' %}<span>TWIN SIGNATURE<small>PERFUME SHOP</small></span>{% endif %}</a>
@@ -12,6 +17,61 @@
 <dialog class="mobile-search-dialog dialog" id="MobileSearchDialog" aria-label="Search our store"><div class="drawer-heading"><h2>Search our store</h2><button class="icon-button" data-dialog-close aria-label="Close search">{% render 'ts-icon', name: 'close' %}</button></div><div class="predictive-search"><form action="{{ routes.search_url }}" method="get" role="search"><label class="visually-hidden" for="MobilePredictiveSearch">Search our store</label><input id="MobilePredictiveSearch" type="search" name="q" placeholder="Search our store" autocomplete="off" data-predictive-search role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="MobilePredictiveResults" autofocus><input type="hidden" name="type" value="product">{% if settings.am_refresh_enabled %}<button type="button" class="search-clear" data-search-clear aria-label="Clear search" hidden>{% render 'ts-icon', name: 'close' %}</button>{% endif %}<button type="submit" aria-label="Search">{% render 'ts-icon', name: 'search' %}</button></form><div id="MobilePredictiveResults" class="predictive-results" role="region" aria-label="Search suggestions" hidden></div></div></dialog>
 <dialog class="mobile-menu dialog" id="MobileMenu" aria-label="Navigation"><div class="drawer-heading"><h2>Explore Twin Signature</h2><button class="icon-button" data-dialog-close aria-label="Close menu">{% render 'ts-icon', name: 'close' %}</button></div><form action="{{ routes.search_url }}" method="get" role="search" class="mobile-search"><label class="visually-hidden" for="MobileSearch">Search our store</label><input id="MobileSearch" type="search" name="q" placeholder="Search our store" required><button aria-label="Search">{% render 'ts-icon', name: 'search' %}</button></form><nav aria-label="Mobile navigation">{% render 'ts-navigation', menu: section.settings.menu %}</nav><a class="button button--outline" href="{{ routes.account_url }}">My account</a></dialog>
 {% stylesheet %}
+  .site-header--dark {
+    --header-surface: #11120f;
+    --header-ink: #f4ead9;
+    --header-border: #d6b57530;
+    --header-accent: #d6b575;
+    --header-search: #ffffff09;
+    --header-search-border: #d6b57560;
+    --header-placeholder: #c7beaf;
+    --header-counter-ink: #171713;
+  }
+
+  .site-header--light {
+    --header-surface: var(--brand-header, #fffdf9);
+    --header-ink: #251f18;
+    --header-border: #e4d9c6;
+    --header-accent: #775521;
+    --header-search: #f3eee6;
+    --header-search-border: #dfd3c0;
+    --header-placeholder: #685d50;
+    --header-counter-ink: #fff9ef;
+  }
+
+  .signature-header-section .site-header {
+    background: var(--header-surface);
+    color: var(--header-ink);
+    border-bottom-color: var(--header-border);
+  }
+
+  .signature-header-section .announcement--dark { background: #080906; color: #eddbb7; }
+  .signature-header-section .announcement--light { background: #eee4d4; color: #4a361e; }
+
+  .site-header .desktop-nav > a,
+  .site-header .desktop-nav > details > summary,
+  .site-header .header-tools > a,
+  .site-header .header-tools > button,
+  .site-header .mobile-menu-button { color: var(--header-ink); }
+
+  .site-header .desktop-nav > a:hover,
+  .site-header .desktop-nav > details > summary:hover,
+  .site-header .header-tools > :hover { color: var(--header-accent); }
+
+  .site-header .predictive-search form {
+    background: var(--header-search);
+    border-color: var(--header-search-border);
+  }
+
+  .site-header .predictive-search form:focus-within { border-color: var(--header-accent); }
+  .site-header .predictive-search input,
+  .site-header .predictive-search form button { color: var(--header-ink); background: transparent; }
+  .site-header .predictive-search input::placeholder { color: var(--header-placeholder); }
+  .site-header .counter-link > span { background: var(--header-accent); color: var(--header-counter-ink); }
+  .site-header :focus-visible { outline: 2px solid var(--header-accent); outline-offset: 4px; }
+  .site-header .predictive-search input:focus-visible { outline: none; }
+  .site-header .predictive-search form button:focus-visible { outline-offset: -6px; }
+
   .client-branding .site-header .wordmark--client-logo > img {
     width: 140px;
     height: auto;
@@ -143,6 +203,16 @@
     {
       "type": "header",
       "content": "Header"
+    },
+    {
+      "type": "select",
+      "id": "color_tone",
+      "label": "Color tone",
+      "options": [
+        { "value": "light", "label": "Light" },
+        { "value": "dark", "label": "Dark" }
+      ],
+      "default": "dark"
     },
     {
       "type": "image_picker",
